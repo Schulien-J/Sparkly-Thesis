@@ -1,0 +1,921 @@
+26/12/17 12:19:54 INFO SparkContext: Running Spark version 3.5.5
+26/12/17 12:19:54 INFO SparkContext: OS info Linux, 7.3.9-200.fc44.x86_64, amd64
+26/12/17 12:19:54 INFO SparkContext: Java version 17.0.21.1
+26/12/17 12:19:54 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/17 12:19:54 INFO ResourceUtils: ==============================================================
+26/12/17 12:19:54 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/17 12:19:54 INFO ResourceUtils: ==============================================================
+26/12/17 12:19:54 INFO SparkContext: Submitted application: Sparkly-Manual
+26/12/17 12:19:55 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/17 12:19:55 INFO ResourceProfile: Limiting resource is cpu
+26/12/17 12:19:55 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/17 12:19:55 INFO SecurityManager: Changing view acls to: schulien
+26/12/17 12:19:55 INFO SecurityManager: Changing modify acls to: schulien
+26/12/17 12:19:55 INFO SecurityManager: Changing view acls groups to: 
+26/12/17 12:19:55 INFO SecurityManager: Changing modify acls groups to: 
+26/12/17 12:19:55 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: schulien; groups with view permissions: EMPTY; users with modify permissions: schulien; groups with modify permissions: EMPTY
+26/12/17 12:19:55 INFO Utils: Successfully started service 'sparkDriver' on port 33443.
+26/12/17 12:19:55 INFO SparkEnv: Registering MapOutputTracker
+26/12/17 12:19:55 INFO SparkEnv: Registering BlockManagerMaster
+26/12/17 12:19:55 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/17 12:19:55 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/17 12:19:55 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/17 12:19:55 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-3a27d5b5-9eed-4985-b67e-b38d9d831c9c
+26/12/17 12:19:55 INFO MemoryStore: MemoryStore started with capacity 434.4 MiB
+26/12/17 12:19:55 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/17 12:19:55 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/12/17 12:19:55 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/12/17 12:19:55 INFO Executor: Starting executor ID driver on host fedora.fritz.box
+26/12/17 12:19:55 INFO Executor: OS info Linux, 7.3.9-200.fc44.x86_64, amd64
+26/12/17 12:19:55 INFO Executor: Java version 17.0.21.1
+26/12/17 12:19:55 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): ''
+26/12/17 12:19:55 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@7b5a5e2 for default.
+26/12/17 12:19:55 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 39937.
+26/12/17 12:19:55 INFO NettyBlockTransferService: Server created on fedora.fritz.box:39937
+26/12/17 12:19:55 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/17 12:19:55 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, fedora.fritz.box, 39937, None)
+26/12/17 12:19:55 INFO BlockManagerMasterEndpoint: Registering block manager fedora.fritz.box:39937 with 434.4 MiB RAM, BlockManagerId(driver, fedora.fritz.box, 39937, None)
+26/12/17 12:19:55 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, fedora.fritz.box, 39937, None)
+26/12/17 12:19:55 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, fedora.fritz.box, 39937, None)
+26/12/17 12:19:56 INFO SharedState: Setting hive.metastore.warehouse.dir ('null') to the value of spark.sql.warehouse.dir.
+26/12/17 12:19:56 INFO SharedState: Warehouse path is 'file:/home/schulien/academics/thesis/Sparkly-Thesis/spark-warehouse'.
+26/12/17 12:20:00 INFO CodeGenerator: Code generated in 317.700554 ms
+26/12/17 12:20:00 INFO DAGScheduler: Registering RDD 11 (first at /home/schulien/academics/thesis/Sparkly-Thesis/sparkly/utils.py:469) as input to shuffle 0
+26/12/17 12:20:00 INFO DAGScheduler: Got map stage job 0 (first at /home/schulien/academics/thesis/Sparkly-Thesis/sparkly/utils.py:469) with 8 output partitions
+26/12/17 12:20:00 INFO DAGScheduler: Final stage: ShuffleMapStage 0 (first at /home/schulien/academics/thesis/Sparkly-Thesis/sparkly/utils.py:469)
+26/12/17 12:20:00 INFO DAGScheduler: Parents of final stage: List()
+26/12/17 12:20:00 INFO DAGScheduler: Missing parents: List()
+26/12/17 12:20:00 INFO DAGScheduler: Submitting ShuffleMapStage 0 (MapPartitionsRDD[11] at first at /home/schulien/academics/thesis/Sparkly-Thesis/sparkly/utils.py:469), which has no missing parents
+26/12/17 12:20:00 INFO MemoryStore: Block broadcast_0 stored as values in memory (estimated size 38.3 KiB, free 434.4 MiB)
+26/12/17 12:20:00 INFO MemoryStore: Block broadcast_0_piece0 stored as bytes in memory (estimated size 18.2 KiB, free 434.3 MiB)
+26/12/17 12:20:00 INFO BlockManagerInfo: Added broadcast_0_piece0 in memory on fedora.fritz.box:39937 (size: 18.2 KiB, free: 434.4 MiB)
+26/12/17 12:20:00 INFO SparkContext: Created broadcast 0 from broadcast at DAGScheduler.scala:1585
+26/12/17 12:20:00 INFO DAGScheduler: Submitting 8 missing tasks from ShuffleMapStage 0 (MapPartitionsRDD[11] at first at /home/schulien/academics/thesis/Sparkly-Thesis/sparkly/utils.py:469) (first 15 tasks are for partitions Vector(0, 1, 2, 3, 4, 5, 6, 7))
+26/12/17 12:20:00 INFO TaskSchedulerImpl: Adding task set 0.0 with 8 tasks resource profile 0
+26/12/17 12:20:00 INFO TaskSetManager: Starting task 0.0 in stage 0.0 (TID 0) (fedora.fritz.box, executor driver, partition 0, PROCESS_LOCAL, 41339 bytes) 
+26/12/17 12:20:00 INFO TaskSetManager: Starting task 1.0 in stage 0.0 (TID 1) (fedora.fritz.box, executor driver, partition 1, PROCESS_LOCAL, 47213 bytes) 
+26/12/17 12:20:00 INFO TaskSetManager: Starting task 2.0 in stage 0.0 (TID 2) (fedora.fritz.box, executor driver, partition 2, PROCESS_LOCAL, 50030 bytes) 
+26/12/17 12:20:00 INFO TaskSetManager: Starting task 3.0 in stage 0.0 (TID 3) (fedora.fritz.box, executor driver, partition 3, PROCESS_LOCAL, 53329 bytes) 
+26/12/17 12:20:00 INFO TaskSetManager: Starting task 4.0 in stage 0.0 (TID 4) (fedora.fritz.box, executor driver, partition 4, PROCESS_LOCAL, 55002 bytes) 
+26/12/17 12:20:00 INFO TaskSetManager: Starting task 5.0 in stage 0.0 (TID 5) (fedora.fritz.box, executor driver, partition 5, PROCESS_LOCAL, 53185 bytes) 
+26/12/17 12:20:00 INFO TaskSetManager: Starting task 6.0 in stage 0.0 (TID 6) (fedora.fritz.box, executor driver, partition 6, PROCESS_LOCAL, 60268 bytes) 
+26/12/17 12:20:00 INFO TaskSetManager: Starting task 7.0 in stage 0.0 (TID 7) (fedora.fritz.box, executor driver, partition 7, PROCESS_LOCAL, 55006 bytes) 
+26/12/17 12:20:00 INFO Executor: Running task 3.0 in stage 0.0 (TID 3)
+26/12/17 12:20:00 INFO Executor: Running task 2.0 in stage 0.0 (TID 2)
+26/12/17 12:20:00 INFO Executor: Running task 6.0 in stage 0.0 (TID 6)
+26/12/17 12:20:00 INFO Executor: Running task 1.0 in stage 0.0 (TID 1)
+26/12/17 12:20:00 INFO Executor: Running task 0.0 in stage 0.0 (TID 0)
+26/12/17 12:20:00 INFO Executor: Running task 5.0 in stage 0.0 (TID 5)
+26/12/17 12:20:00 INFO Executor: Running task 4.0 in stage 0.0 (TID 4)
+26/12/17 12:20:00 INFO Executor: Running task 7.0 in stage 0.0 (TID 7)
+26/12/17 12:20:01 INFO CodeGenerator: Code generated in 82.209631 ms
+26/12/17 12:20:01 INFO CodeGenerator: Code generated in 69.510338 ms
+26/12/17 12:20:01 INFO CodeGenerator: Code generated in 31.444028 ms
+26/12/17 12:20:01 INFO CodeGenerator: Code generated in 73.644099 ms
+26/12/17 12:20:01 INFO CodeGenerator: Code generated in 33.124365 ms
+26/12/17 12:20:01 INFO PythonRunner: Times: total = 1047, boot = 753, init = 292, finish = 2
+26/12/17 12:20:01 INFO PythonRunner: Times: total = 1091, boot = 764, init = 325, finish = 2
+26/12/17 12:20:01 INFO PythonRunner: Times: total = 1209, boot = 793, init = 414, finish = 2
+26/12/17 12:20:01 INFO PythonRunner: Times: total = 1217, boot = 778, init = 437, finish = 2
+26/12/17 12:20:01 INFO PythonRunner: Times: total = 1177, boot = 802, init = 373, finish = 2
+26/12/17 12:20:01 INFO PythonRunner: Times: total = 1162, boot = 744, init = 417, finish = 1
+26/12/17 12:20:01 INFO PythonRunner: Times: total = 1050, boot = 749, init = 296, finish = 5
+26/12/17 12:20:01 INFO PythonRunner: Times: total = 1130, boot = 759, init = 369, finish = 2
+26/12/17 12:20:02 INFO Executor: Finished task 0.0 in stage 0.0 (TID 0). 2929 bytes result sent to driver
+26/12/17 12:20:02 INFO Executor: Finished task 6.0 in stage 0.0 (TID 6). 2929 bytes result sent to driver
+26/12/17 12:20:02 INFO Executor: Finished task 4.0 in stage 0.0 (TID 4). 2929 bytes result sent to driver
+26/12/17 12:20:02 INFO Executor: Finished task 3.0 in stage 0.0 (TID 3). 2929 bytes result sent to driver
+26/12/17 12:20:02 INFO Executor: Finished task 7.0 in stage 0.0 (TID 7). 2929 bytes result sent to driver
+26/12/17 12:20:02 INFO Executor: Finished task 1.0 in stage 0.0 (TID 1). 2929 bytes result sent to driver
+26/12/17 12:20:02 INFO Executor: Finished task 5.0 in stage 0.0 (TID 5). 2929 bytes result sent to driver
+26/12/17 12:20:02 INFO Executor: Finished task 2.0 in stage 0.0 (TID 2). 2929 bytes result sent to driver
+26/12/17 12:20:02 INFO TaskSetManager: Finished task 5.0 in stage 0.0 (TID 5) in 1708 ms on fedora.fritz.box (executor driver) (1/8)
+26/12/17 12:20:02 INFO TaskSetManager: Finished task 7.0 in stage 0.0 (TID 7) in 1709 ms on fedora.fritz.box (executor driver) (2/8)
+26/12/17 12:20:02 INFO TaskSetManager: Finished task 1.0 in stage 0.0 (TID 1) in 1714 ms on fedora.fritz.box (executor driver) (3/8)
+26/12/17 12:20:02 INFO TaskSetManager: Finished task 3.0 in stage 0.0 (TID 3) in 1714 ms on fedora.fritz.box (executor driver) (4/8)
+26/12/17 12:20:02 INFO TaskSetManager: Finished task 6.0 in stage 0.0 (TID 6) in 1713 ms on fedora.fritz.box (executor driver) (5/8)
+26/12/17 12:20:02 INFO TaskSetManager: Finished task 4.0 in stage 0.0 (TID 4) in 1715 ms on fedora.fritz.box (executor driver) (6/8)
+26/12/17 12:20:02 INFO TaskSetManager: Finished task 0.0 in stage 0.0 (TID 0) in 1734 ms on fedora.fritz.box (executor driver) (7/8)
+26/12/17 12:20:02 INFO TaskSetManager: Finished task 2.0 in stage 0.0 (TID 2) in 1717 ms on fedora.fritz.box (executor driver) (8/8)
+26/12/17 12:20:02 INFO TaskSchedulerImpl: Removed TaskSet 0.0, whose tasks have all completed, from pool 
+26/12/17 12:20:02 INFO PythonAccumulatorV2: Connected to AccumulatorServer at host: 127.0.0.1 port: 34847
+26/12/17 12:20:02 INFO DAGScheduler: ShuffleMapStage 0 (first at /home/schulien/academics/thesis/Sparkly-Thesis/sparkly/utils.py:469) finished in 1.912 s
+26/12/17 12:20:02 INFO DAGScheduler: looking for newly runnable stages
+26/12/17 12:20:02 INFO DAGScheduler: running: Set()
+26/12/17 12:20:02 INFO DAGScheduler: waiting: Set()
+26/12/17 12:20:02 INFO DAGScheduler: failed: Set()
+26/12/17 12:20:02 INFO ShufflePartitionsUtil: For shuffle(0), advisory target size: 67108864, actual target size 1048576, minimum partition size: 1048576
+26/12/17 12:20:02 INFO CodeGenerator: Code generated in 51.864089 ms
+26/12/17 12:20:02 INFO DAGScheduler: Registering RDD 14 (first at /home/schulien/academics/thesis/Sparkly-Thesis/sparkly/utils.py:469) as input to shuffle 1
+26/12/17 12:20:02 INFO DAGScheduler: Got map stage job 1 (first at /home/schulien/academics/thesis/Sparkly-Thesis/sparkly/utils.py:469) with 1 output partitions
+26/12/17 12:20:02 INFO DAGScheduler: Final stage: ShuffleMapStage 2 (first at /home/schulien/academics/thesis/Sparkly-Thesis/sparkly/utils.py:469)
+26/12/17 12:20:02 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 1)
+26/12/17 12:20:02 INFO DAGScheduler: Missing parents: List()
+26/12/17 12:20:02 INFO DAGScheduler: Submitting ShuffleMapStage 2 (MapPartitionsRDD[14] at first at /home/schulien/academics/thesis/Sparkly-Thesis/sparkly/utils.py:469), which has no missing parents
+26/12/17 12:20:02 INFO MemoryStore: Block broadcast_1 stored as values in memory (estimated size 49.8 KiB, free 434.3 MiB)
+26/12/17 12:20:02 INFO MemoryStore: Block broadcast_1_piece0 stored as bytes in memory (estimated size 22.6 KiB, free 434.3 MiB)
+26/12/17 12:20:02 INFO BlockManagerInfo: Added broadcast_1_piece0 in memory on fedora.fritz.box:39937 (size: 22.6 KiB, free: 434.4 MiB)
+26/12/17 12:20:02 INFO SparkContext: Created broadcast 1 from broadcast at DAGScheduler.scala:1585
+26/12/17 12:20:02 INFO DAGScheduler: Submitting 1 missing tasks from ShuffleMapStage 2 (MapPartitionsRDD[14] at first at /home/schulien/academics/thesis/Sparkly-Thesis/sparkly/utils.py:469) (first 15 tasks are for partitions Vector(0))
+26/12/17 12:20:02 INFO TaskSchedulerImpl: Adding task set 2.0 with 1 tasks resource profile 0
+26/12/17 12:20:02 INFO TaskSetManager: Starting task 0.0 in stage 2.0 (TID 8) (fedora.fritz.box, executor driver, partition 0, NODE_LOCAL, 8988 bytes) 
+26/12/17 12:20:02 INFO Executor: Running task 0.0 in stage 2.0 (TID 8)
+26/12/17 12:20:02 INFO ShuffleBlockFetcherIterator: Getting 8 (57.7 KiB) non-empty blocks including 8 (57.7 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/17 12:20:02 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 23 ms
+26/12/17 12:20:02 INFO CodeGenerator: Code generated in 69.15637 ms
+26/12/17 12:20:02 INFO Executor: Finished task 0.0 in stage 2.0 (TID 8). 5759 bytes result sent to driver
+26/12/17 12:20:02 INFO TaskSetManager: Finished task 0.0 in stage 2.0 (TID 8) in 213 ms on fedora.fritz.box (executor driver) (1/1)
+26/12/17 12:20:02 INFO TaskSchedulerImpl: Removed TaskSet 2.0, whose tasks have all completed, from pool 
+26/12/17 12:20:02 INFO DAGScheduler: ShuffleMapStage 2 (first at /home/schulien/academics/thesis/Sparkly-Thesis/sparkly/utils.py:469) finished in 0.237 s
+26/12/17 12:20:02 INFO DAGScheduler: looking for newly runnable stages
+26/12/17 12:20:02 INFO DAGScheduler: running: Set()
+26/12/17 12:20:02 INFO DAGScheduler: waiting: Set()
+26/12/17 12:20:02 INFO DAGScheduler: failed: Set()
+26/12/17 12:20:02 INFO CodeGenerator: Code generated in 18.551779 ms
+26/12/17 12:20:02 INFO SparkContext: Starting job: first at /home/schulien/academics/thesis/Sparkly-Thesis/sparkly/utils.py:469
+26/12/17 12:20:02 INFO DAGScheduler: Got job 2 (first at /home/schulien/academics/thesis/Sparkly-Thesis/sparkly/utils.py:469) with 1 output partitions
+26/12/17 12:20:02 INFO DAGScheduler: Final stage: ResultStage 5 (first at /home/schulien/academics/thesis/Sparkly-Thesis/sparkly/utils.py:469)
+26/12/17 12:20:02 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 4)
+26/12/17 12:20:02 INFO DAGScheduler: Missing parents: List()
+26/12/17 12:20:02 INFO DAGScheduler: Submitting ResultStage 5 (MapPartitionsRDD[17] at first at /home/schulien/academics/thesis/Sparkly-Thesis/sparkly/utils.py:469), which has no missing parents
+26/12/17 12:20:02 INFO MemoryStore: Block broadcast_2 stored as values in memory (estimated size 13.3 KiB, free 434.3 MiB)
+26/12/17 12:20:02 INFO MemoryStore: Block broadcast_2_piece0 stored as bytes in memory (estimated size 6.1 KiB, free 434.3 MiB)
+26/12/17 12:20:02 INFO BlockManagerInfo: Added broadcast_2_piece0 in memory on fedora.fritz.box:39937 (size: 6.1 KiB, free: 434.4 MiB)
+26/12/17 12:20:02 INFO SparkContext: Created broadcast 2 from broadcast at DAGScheduler.scala:1585
+26/12/17 12:20:02 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 5 (MapPartitionsRDD[17] at first at /home/schulien/academics/thesis/Sparkly-Thesis/sparkly/utils.py:469) (first 15 tasks are for partitions Vector(0))
+26/12/17 12:20:02 INFO TaskSchedulerImpl: Adding task set 5.0 with 1 tasks resource profile 0
+26/12/17 12:20:02 INFO TaskSetManager: Starting task 0.0 in stage 5.0 (TID 9) (fedora.fritz.box, executor driver, partition 0, NODE_LOCAL, 8999 bytes) 
+26/12/17 12:20:02 INFO Executor: Running task 0.0 in stage 5.0 (TID 9)
+26/12/17 12:20:02 INFO ShuffleBlockFetcherIterator: Getting 1 (66.0 B) non-empty blocks including 1 (66.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/17 12:20:02 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 1 ms
+26/12/17 12:20:02 INFO CodeGenerator: Code generated in 12.969046 ms
+26/12/17 12:20:02 INFO Executor: Finished task 0.0 in stage 5.0 (TID 9). 4039 bytes result sent to driver
+26/12/17 12:20:02 INFO TaskSetManager: Finished task 0.0 in stage 5.0 (TID 9) in 46 ms on fedora.fritz.box (executor driver) (1/1)
+26/12/17 12:20:02 INFO TaskSchedulerImpl: Removed TaskSet 5.0, whose tasks have all completed, from pool 
+26/12/17 12:20:02 INFO DAGScheduler: ResultStage 5 (first at /home/schulien/academics/thesis/Sparkly-Thesis/sparkly/utils.py:469) finished in 0.058 s
+26/12/17 12:20:02 INFO DAGScheduler: Job 2 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/17 12:20:02 INFO TaskSchedulerImpl: Killing all running tasks in stage 5: Stage finished
+26/12/17 12:20:02 INFO DAGScheduler: Job 2 finished: first at /home/schulien/academics/thesis/Sparkly-Thesis/sparkly/utils.py:469, took 0.070375 s
+26/12/17 12:20:02 INFO CodeGenerator: Code generated in 12.911949 ms
+26/12/17 12:20:02 INFO SparkContext: Starting job: zipWithIndex at /home/schulien/academics/thesis/Sparkly-Thesis/sparkly/index/lucene_index.py:392
+26/12/17 12:20:02 INFO DAGScheduler: Got job 3 (zipWithIndex at /home/schulien/academics/thesis/Sparkly-Thesis/sparkly/index/lucene_index.py:392) with 8 output partitions
+26/12/17 12:20:02 INFO DAGScheduler: Final stage: ResultStage 6 (zipWithIndex at /home/schulien/academics/thesis/Sparkly-Thesis/sparkly/index/lucene_index.py:392)
+26/12/17 12:20:02 INFO DAGScheduler: Parents of final stage: List()
+26/12/17 12:20:02 INFO DAGScheduler: Missing parents: List()
+26/12/17 12:20:02 INFO DAGScheduler: Submitting ResultStage 6 (PythonRDD[22] at zipWithIndex at /home/schulien/academics/thesis/Sparkly-Thesis/sparkly/index/lucene_index.py:392), which has no missing parents
+26/12/17 12:20:03 INFO MemoryStore: Block broadcast_3 stored as values in memory (estimated size 17.4 KiB, free 434.2 MiB)
+26/12/17 12:20:03 INFO MemoryStore: Block broadcast_3_piece0 stored as bytes in memory (estimated size 8.1 KiB, free 434.2 MiB)
+26/12/17 12:20:03 INFO BlockManagerInfo: Added broadcast_3_piece0 in memory on fedora.fritz.box:39937 (size: 8.1 KiB, free: 434.3 MiB)
+26/12/17 12:20:03 INFO SparkContext: Created broadcast 3 from broadcast at DAGScheduler.scala:1585
+26/12/17 12:20:03 INFO DAGScheduler: Submitting 8 missing tasks from ResultStage 6 (PythonRDD[22] at zipWithIndex at /home/schulien/academics/thesis/Sparkly-Thesis/sparkly/index/lucene_index.py:392) (first 15 tasks are for partitions Vector(0, 1, 2, 3, 4, 5, 6, 7))
+26/12/17 12:20:03 INFO TaskSchedulerImpl: Adding task set 6.0 with 8 tasks resource profile 0
+26/12/17 12:20:03 INFO TaskSetManager: Starting task 0.0 in stage 6.0 (TID 10) (fedora.fritz.box, executor driver, partition 0, PROCESS_LOCAL, 41350 bytes) 
+26/12/17 12:20:03 INFO TaskSetManager: Starting task 1.0 in stage 6.0 (TID 11) (fedora.fritz.box, executor driver, partition 1, PROCESS_LOCAL, 47224 bytes) 
+26/12/17 12:20:03 INFO TaskSetManager: Starting task 2.0 in stage 6.0 (TID 12) (fedora.fritz.box, executor driver, partition 2, PROCESS_LOCAL, 50041 bytes) 
+26/12/17 12:20:03 INFO TaskSetManager: Starting task 3.0 in stage 6.0 (TID 13) (fedora.fritz.box, executor driver, partition 3, PROCESS_LOCAL, 53340 bytes) 
+26/12/17 12:20:03 INFO TaskSetManager: Starting task 4.0 in stage 6.0 (TID 14) (fedora.fritz.box, executor driver, partition 4, PROCESS_LOCAL, 55013 bytes) 
+26/12/17 12:20:03 INFO TaskSetManager: Starting task 5.0 in stage 6.0 (TID 15) (fedora.fritz.box, executor driver, partition 5, PROCESS_LOCAL, 53196 bytes) 
+26/12/17 12:20:03 INFO TaskSetManager: Starting task 6.0 in stage 6.0 (TID 16) (fedora.fritz.box, executor driver, partition 6, PROCESS_LOCAL, 60279 bytes) 
+26/12/17 12:20:03 INFO TaskSetManager: Starting task 7.0 in stage 6.0 (TID 17) (fedora.fritz.box, executor driver, partition 7, PROCESS_LOCAL, 55017 bytes) 
+26/12/17 12:20:03 INFO Executor: Running task 0.0 in stage 6.0 (TID 10)
+26/12/17 12:20:03 INFO Executor: Running task 2.0 in stage 6.0 (TID 12)
+26/12/17 12:20:03 INFO Executor: Running task 3.0 in stage 6.0 (TID 13)
+26/12/17 12:20:03 INFO Executor: Running task 7.0 in stage 6.0 (TID 17)
+26/12/17 12:20:03 INFO Executor: Running task 5.0 in stage 6.0 (TID 15)
+26/12/17 12:20:03 INFO Executor: Running task 4.0 in stage 6.0 (TID 14)
+26/12/17 12:20:03 INFO Executor: Running task 6.0 in stage 6.0 (TID 16)
+26/12/17 12:20:03 INFO Executor: Running task 1.0 in stage 6.0 (TID 11)
+26/12/17 12:20:03 INFO CodeGenerator: Code generated in 45.129591 ms
+26/12/17 12:20:03 INFO BlockManagerInfo: Removed broadcast_2_piece0 on fedora.fritz.box:39937 in memory (size: 6.1 KiB, free: 434.4 MiB)
+26/12/17 12:20:03 INFO BlockManagerInfo: Removed broadcast_1_piece0 on fedora.fritz.box:39937 in memory (size: 22.6 KiB, free: 434.4 MiB)
+26/12/17 12:20:03 INFO PythonRunner: Times: total = 269, boot = -1338, init = 1606, finish = 1
+26/12/17 12:20:03 INFO PythonRunner: Times: total = 334, boot = -1217, init = 1550, finish = 1
+26/12/17 12:20:03 INFO PythonRunner: Times: total = 416, boot = -1257, init = 1672, finish = 1
+26/12/17 12:20:03 INFO PythonRunner: Times: total = 438, boot = -1308, init = 1745, finish = 1
+26/12/17 12:20:03 INFO PythonRunner: Times: total = 494, boot = -1390, init = 1884, finish = 0
+26/12/17 12:20:03 INFO PythonRunner: Times: total = 466, boot = 23, init = 434, finish = 9
+26/12/17 12:20:03 INFO Executor: Finished task 5.0 in stage 6.0 (TID 15). 1688 bytes result sent to driver
+26/12/17 12:20:03 INFO TaskSetManager: Finished task 5.0 in stage 6.0 (TID 15) in 577 ms on fedora.fritz.box (executor driver) (1/8)
+26/12/17 12:20:03 INFO PythonRunner: Times: total = 578, boot = 36, init = 540, finish = 2
+26/12/17 12:20:03 INFO Executor: Finished task 6.0 in stage 6.0 (TID 16). 1731 bytes result sent to driver
+26/12/17 12:20:03 INFO TaskSetManager: Finished task 6.0 in stage 6.0 (TID 16) in 677 ms on fedora.fritz.box (executor driver) (2/8)
+26/12/17 12:20:03 INFO PythonRunner: Times: total = 663, boot = -1228, init = 1891, finish = 0
+26/12/17 12:20:03 INFO PythonRunner: Times: total = 664, boot = -1379, init = 2042, finish = 1
+26/12/17 12:20:03 INFO PythonRunner: Times: total = 621, boot = 79, init = 541, finish = 1
+26/12/17 12:20:03 INFO PythonRunner: Times: total = 616, boot = 59, init = 556, finish = 1
+26/12/17 12:20:03 INFO Executor: Finished task 3.0 in stage 6.0 (TID 13). 1688 bytes result sent to driver
+26/12/17 12:20:03 INFO Executor: Finished task 0.0 in stage 6.0 (TID 10). 1688 bytes result sent to driver
+26/12/17 12:20:03 INFO TaskSetManager: Finished task 3.0 in stage 6.0 (TID 13) in 728 ms on fedora.fritz.box (executor driver) (3/8)
+26/12/17 12:20:03 INFO TaskSetManager: Finished task 0.0 in stage 6.0 (TID 10) in 732 ms on fedora.fritz.box (executor driver) (4/8)
+26/12/17 12:20:03 INFO PythonRunner: Times: total = 670, boot = 122, init = 546, finish = 2
+26/12/17 12:20:03 INFO Executor: Finished task 7.0 in stage 6.0 (TID 17). 1688 bytes result sent to driver
+26/12/17 12:20:03 INFO TaskSetManager: Finished task 7.0 in stage 6.0 (TID 17) in 765 ms on fedora.fritz.box (executor driver) (5/8)
+26/12/17 12:20:03 INFO PythonRunner: Times: total = 733, boot = -1272, init = 2004, finish = 1
+26/12/17 12:20:03 INFO PythonRunner: Times: total = 724, boot = 14, init = 708, finish = 2
+26/12/17 12:20:03 INFO Executor: Finished task 4.0 in stage 6.0 (TID 14). 1688 bytes result sent to driver
+26/12/17 12:20:03 INFO TaskSetManager: Finished task 4.0 in stage 6.0 (TID 14) in 813 ms on fedora.fritz.box (executor driver) (6/8)
+26/12/17 12:20:03 INFO PythonRunner: Times: total = 744, boot = 142, init = 600, finish = 2
+26/12/17 12:20:03 INFO Executor: Finished task 1.0 in stage 6.0 (TID 11). 1688 bytes result sent to driver
+26/12/17 12:20:03 INFO TaskSetManager: Finished task 1.0 in stage 6.0 (TID 11) in 834 ms on fedora.fritz.box (executor driver) (7/8)
+26/12/17 12:20:03 INFO PythonRunner: Times: total = 782, boot = 103, init = 678, finish = 1
+26/12/17 12:20:03 INFO Executor: Finished task 2.0 in stage 6.0 (TID 12). 1688 bytes result sent to driver
+26/12/17 12:20:03 INFO TaskSetManager: Finished task 2.0 in stage 6.0 (TID 12) in 875 ms on fedora.fritz.box (executor driver) (8/8)
+26/12/17 12:20:03 INFO TaskSchedulerImpl: Removed TaskSet 6.0, whose tasks have all completed, from pool 
+26/12/17 12:20:03 INFO DAGScheduler: ResultStage 6 (zipWithIndex at /home/schulien/academics/thesis/Sparkly-Thesis/sparkly/index/lucene_index.py:392) finished in 0.894 s
+26/12/17 12:20:03 INFO DAGScheduler: Job 3 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/17 12:20:03 INFO TaskSchedulerImpl: Killing all running tasks in stage 6: Stage finished
+26/12/17 12:20:03 INFO DAGScheduler: Job 3 finished: zipWithIndex at /home/schulien/academics/thesis/Sparkly-Thesis/sparkly/index/lucene_index.py:392, took 0.903500 s
+26/12/17 12:20:03 INFO CodeGenerator: Code generated in 11.895724 ms
+26/12/17 12:20:03 INFO SparkContext: Starting job: toPandas at /home/schulien/academics/thesis/Sparkly-Thesis/sparkly/index/lucene_index.py:668
+26/12/17 12:20:03 INFO DAGScheduler: Got job 4 (toPandas at /home/schulien/academics/thesis/Sparkly-Thesis/sparkly/index/lucene_index.py:668) with 8 output partitions
+26/12/17 12:20:03 INFO DAGScheduler: Final stage: ResultStage 7 (toPandas at /home/schulien/academics/thesis/Sparkly-Thesis/sparkly/index/lucene_index.py:668)
+26/12/17 12:20:03 INFO DAGScheduler: Parents of final stage: List()
+26/12/17 12:20:03 INFO DAGScheduler: Missing parents: List()
+26/12/17 12:20:03 INFO DAGScheduler: Submitting ResultStage 7 (MapPartitionsRDD[28] at toPandas at /home/schulien/academics/thesis/Sparkly-Thesis/sparkly/index/lucene_index.py:668), which has no missing parents
+26/12/17 12:20:04 INFO MemoryStore: Block broadcast_4 stored as values in memory (estimated size 27.4 KiB, free 434.3 MiB)
+26/12/17 12:20:04 INFO MemoryStore: Block broadcast_4_piece0 stored as bytes in memory (estimated size 12.1 KiB, free 434.3 MiB)
+26/12/17 12:20:04 INFO BlockManagerInfo: Added broadcast_4_piece0 in memory on fedora.fritz.box:39937 (size: 12.1 KiB, free: 434.4 MiB)
+26/12/17 12:20:04 INFO SparkContext: Created broadcast 4 from broadcast at DAGScheduler.scala:1585
+26/12/17 12:20:04 INFO DAGScheduler: Submitting 8 missing tasks from ResultStage 7 (MapPartitionsRDD[28] at toPandas at /home/schulien/academics/thesis/Sparkly-Thesis/sparkly/index/lucene_index.py:668) (first 15 tasks are for partitions Vector(0, 1, 2, 3, 4, 5, 6, 7))
+26/12/17 12:20:04 INFO TaskSchedulerImpl: Adding task set 7.0 with 8 tasks resource profile 0
+26/12/17 12:20:04 INFO TaskSetManager: Starting task 0.0 in stage 7.0 (TID 18) (fedora.fritz.box, executor driver, partition 0, PROCESS_LOCAL, 41350 bytes) 
+26/12/17 12:20:04 INFO TaskSetManager: Starting task 1.0 in stage 7.0 (TID 19) (fedora.fritz.box, executor driver, partition 1, PROCESS_LOCAL, 47224 bytes) 
+26/12/17 12:20:04 INFO TaskSetManager: Starting task 2.0 in stage 7.0 (TID 20) (fedora.fritz.box, executor driver, partition 2, PROCESS_LOCAL, 50041 bytes) 
+26/12/17 12:20:04 INFO TaskSetManager: Starting task 3.0 in stage 7.0 (TID 21) (fedora.fritz.box, executor driver, partition 3, PROCESS_LOCAL, 53340 bytes) 
+26/12/17 12:20:04 INFO TaskSetManager: Starting task 4.0 in stage 7.0 (TID 22) (fedora.fritz.box, executor driver, partition 4, PROCESS_LOCAL, 55013 bytes) 
+26/12/17 12:20:04 INFO TaskSetManager: Starting task 5.0 in stage 7.0 (TID 23) (fedora.fritz.box, executor driver, partition 5, PROCESS_LOCAL, 53196 bytes) 
+26/12/17 12:20:04 INFO TaskSetManager: Starting task 6.0 in stage 7.0 (TID 24) (fedora.fritz.box, executor driver, partition 6, PROCESS_LOCAL, 60279 bytes) 
+26/12/17 12:20:04 INFO TaskSetManager: Starting task 7.0 in stage 7.0 (TID 25) (fedora.fritz.box, executor driver, partition 7, PROCESS_LOCAL, 55017 bytes) 
+26/12/17 12:20:04 INFO Executor: Running task 0.0 in stage 7.0 (TID 18)
+26/12/17 12:20:04 INFO Executor: Running task 1.0 in stage 7.0 (TID 19)
+26/12/17 12:20:04 INFO Executor: Running task 3.0 in stage 7.0 (TID 21)
+26/12/17 12:20:04 INFO Executor: Running task 4.0 in stage 7.0 (TID 22)
+26/12/17 12:20:04 INFO Executor: Running task 7.0 in stage 7.0 (TID 25)
+26/12/17 12:20:04 INFO Executor: Running task 5.0 in stage 7.0 (TID 23)
+26/12/17 12:20:04 INFO Executor: Running task 2.0 in stage 7.0 (TID 20)
+26/12/17 12:20:04 INFO Executor: Running task 6.0 in stage 7.0 (TID 24)
+26/12/17 12:20:04 INFO CodeGenerator: Code generated in 22.598058 ms
+26/12/17 12:20:04 INFO PythonRunner: Times: total = 389, boot = -515, init = 903, finish = 1
+26/12/17 12:20:04 INFO PythonRunner: Times: total = 396, boot = -278, init = 666, finish = 8
+26/12/17 12:20:04 INFO Executor: Finished task 2.0 in stage 7.0 (TID 20). 8807 bytes result sent to driver
+26/12/17 12:20:04 INFO TaskSetManager: Finished task 2.0 in stage 7.0 (TID 20) in 442 ms on fedora.fritz.box (executor driver) (1/8)
+26/12/17 12:20:04 INFO PythonRunner: Times: total = 488, boot = -609, init = 1096, finish = 1
+26/12/17 12:20:04 INFO PythonRunner: Times: total = 504, boot = -673, init = 1176, finish = 1
+26/12/17 12:20:04 INFO PythonRunner: Times: total = 513, boot = -438, init = 940, finish = 11
+26/12/17 12:20:04 INFO PythonRunner: Times: total = 465, boot = -226, init = 680, finish = 11
+26/12/17 12:20:04 INFO Executor: Finished task 5.0 in stage 7.0 (TID 23). 7952 bytes result sent to driver
+26/12/17 12:20:04 INFO TaskSetManager: Finished task 5.0 in stage 7.0 (TID 23) in 553 ms on fedora.fritz.box (executor driver) (2/8)
+26/12/17 12:20:04 INFO Executor: Finished task 1.0 in stage 7.0 (TID 19). 9221 bytes result sent to driver
+26/12/17 12:20:04 INFO TaskSetManager: Finished task 1.0 in stage 7.0 (TID 19) in 564 ms on fedora.fritz.box (executor driver) (3/8)
+26/12/17 12:20:04 INFO PythonRunner: Times: total = 596, boot = -425, init = 1020, finish = 1
+26/12/17 12:20:04 INFO PythonRunner: Times: total = 603, boot = -280, init = 882, finish = 1
+26/12/17 12:20:04 INFO PythonRunner: Times: total = 606, boot = -314, init = 919, finish = 1
+26/12/17 12:20:04 INFO PythonRunner: Times: total = 612, boot = -273, init = 879, finish = 6
+26/12/17 12:20:04 INFO Executor: Finished task 4.0 in stage 7.0 (TID 22). 7734 bytes result sent to driver
+26/12/17 12:20:04 INFO TaskSetManager: Finished task 4.0 in stage 7.0 (TID 22) in 650 ms on fedora.fritz.box (executor driver) (4/8)
+26/12/17 12:20:04 INFO PythonRunner: Times: total = 620, boot = -261, init = 878, finish = 3
+26/12/17 12:20:04 INFO Executor: Finished task 7.0 in stage 7.0 (TID 25). 8872 bytes result sent to driver
+26/12/17 12:20:04 INFO TaskSetManager: Finished task 7.0 in stage 7.0 (TID 25) in 684 ms on fedora.fritz.box (executor driver) (5/8)
+26/12/17 12:20:04 INFO PythonRunner: Times: total = 663, boot = -512, init = 1174, finish = 1
+26/12/17 12:20:04 INFO PythonRunner: Times: total = 669, boot = -281, init = 949, finish = 1
+26/12/17 12:20:04 INFO PythonRunner: Times: total = 626, boot = -242, init = 862, finish = 6
+26/12/17 12:20:04 INFO Executor: Finished task 0.0 in stage 7.0 (TID 18). 8537 bytes result sent to driver
+26/12/17 12:20:04 INFO TaskSetManager: Finished task 0.0 in stage 7.0 (TID 18) in 711 ms on fedora.fritz.box (executor driver) (6/8)
+26/12/17 12:20:04 INFO PythonRunner: Times: total = 670, boot = -250, init = 913, finish = 7
+26/12/17 12:20:04 INFO Executor: Finished task 3.0 in stage 7.0 (TID 21). 7989 bytes result sent to driver
+26/12/17 12:20:04 INFO TaskSetManager: Finished task 3.0 in stage 7.0 (TID 21) in 721 ms on fedora.fritz.box (executor driver) (7/8)
+26/12/17 12:20:04 INFO PythonRunner: Times: total = 600, boot = -244, init = 840, finish = 4
+26/12/17 12:20:04 INFO Executor: Finished task 6.0 in stage 7.0 (TID 24). 8088 bytes result sent to driver
+26/12/17 12:20:04 INFO TaskSetManager: Finished task 6.0 in stage 7.0 (TID 24) in 744 ms on fedora.fritz.box (executor driver) (8/8)
+26/12/17 12:20:04 INFO TaskSchedulerImpl: Removed TaskSet 7.0, whose tasks have all completed, from pool 
+26/12/17 12:20:04 INFO DAGScheduler: ResultStage 7 (toPandas at /home/schulien/academics/thesis/Sparkly-Thesis/sparkly/index/lucene_index.py:668) finished in 0.758 s
+26/12/17 12:20:04 INFO DAGScheduler: Job 4 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/17 12:20:04 INFO TaskSchedulerImpl: Killing all running tasks in stage 7: Stage finished
+26/12/17 12:20:04 INFO DAGScheduler: Job 4 finished: toPandas at /home/schulien/academics/thesis/Sparkly-Thesis/sparkly/index/lucene_index.py:668, took 0.767839 s
+26/12/17 12:20:06 INFO DAGScheduler: Registering RDD 30 (first at /home/schulien/academics/thesis/Sparkly-Thesis/sparkly/utils.py:469) as input to shuffle 2
+26/12/17 12:20:06 INFO DAGScheduler: Got map stage job 5 (first at /home/schulien/academics/thesis/Sparkly-Thesis/sparkly/utils.py:469) with 8 output partitions
+26/12/17 12:20:06 INFO DAGScheduler: Final stage: ShuffleMapStage 8 (first at /home/schulien/academics/thesis/Sparkly-Thesis/sparkly/utils.py:469)
+26/12/17 12:20:06 INFO DAGScheduler: Parents of final stage: List()
+26/12/17 12:20:06 INFO DAGScheduler: Missing parents: List()
+26/12/17 12:20:06 INFO DAGScheduler: Submitting ShuffleMapStage 8 (MapPartitionsRDD[30] at first at /home/schulien/academics/thesis/Sparkly-Thesis/sparkly/utils.py:469), which has no missing parents
+26/12/17 12:20:06 INFO MemoryStore: Block broadcast_5 stored as values in memory (estimated size 37.9 KiB, free 434.2 MiB)
+26/12/17 12:20:06 INFO MemoryStore: Block broadcast_5_piece0 stored as bytes in memory (estimated size 18.1 KiB, free 434.2 MiB)
+26/12/17 12:20:06 INFO BlockManagerInfo: Added broadcast_5_piece0 in memory on fedora.fritz.box:39937 (size: 18.1 KiB, free: 434.3 MiB)
+26/12/17 12:20:06 INFO SparkContext: Created broadcast 5 from broadcast at DAGScheduler.scala:1585
+26/12/17 12:20:06 INFO DAGScheduler: Submitting 8 missing tasks from ShuffleMapStage 8 (MapPartitionsRDD[30] at first at /home/schulien/academics/thesis/Sparkly-Thesis/sparkly/utils.py:469) (first 15 tasks are for partitions Vector(0, 1, 2, 3, 4, 5, 6, 7))
+26/12/17 12:20:06 INFO TaskSchedulerImpl: Adding task set 8.0 with 8 tasks resource profile 0
+26/12/17 12:20:06 INFO TaskSetManager: Starting task 0.0 in stage 8.0 (TID 26) (fedora.fritz.box, executor driver, partition 0, PROCESS_LOCAL, 21429 bytes) 
+26/12/17 12:20:06 INFO TaskSetManager: Starting task 1.0 in stage 8.0 (TID 27) (fedora.fritz.box, executor driver, partition 1, PROCESS_LOCAL, 22021 bytes) 
+26/12/17 12:20:06 INFO TaskSetManager: Starting task 2.0 in stage 8.0 (TID 28) (fedora.fritz.box, executor driver, partition 2, PROCESS_LOCAL, 22409 bytes) 
+26/12/17 12:20:06 INFO TaskSetManager: Starting task 3.0 in stage 8.0 (TID 29) (fedora.fritz.box, executor driver, partition 3, PROCESS_LOCAL, 22442 bytes) 
+26/12/17 12:20:06 INFO TaskSetManager: Starting task 4.0 in stage 8.0 (TID 30) (fedora.fritz.box, executor driver, partition 4, PROCESS_LOCAL, 26483 bytes) 
+26/12/17 12:20:06 INFO TaskSetManager: Starting task 5.0 in stage 8.0 (TID 31) (fedora.fritz.box, executor driver, partition 5, PROCESS_LOCAL, 22987 bytes) 
+26/12/17 12:20:06 INFO TaskSetManager: Starting task 6.0 in stage 8.0 (TID 32) (fedora.fritz.box, executor driver, partition 6, PROCESS_LOCAL, 24824 bytes) 
+26/12/17 12:20:06 INFO TaskSetManager: Starting task 7.0 in stage 8.0 (TID 33) (fedora.fritz.box, executor driver, partition 7, PROCESS_LOCAL, 25551 bytes) 
+26/12/17 12:20:06 INFO Executor: Running task 0.0 in stage 8.0 (TID 26)
+26/12/17 12:20:06 INFO Executor: Running task 2.0 in stage 8.0 (TID 28)
+26/12/17 12:20:06 INFO Executor: Running task 1.0 in stage 8.0 (TID 27)
+26/12/17 12:20:06 INFO Executor: Running task 4.0 in stage 8.0 (TID 30)
+26/12/17 12:20:06 INFO Executor: Running task 5.0 in stage 8.0 (TID 31)
+26/12/17 12:20:06 INFO Executor: Running task 7.0 in stage 8.0 (TID 33)
+26/12/17 12:20:06 INFO Executor: Running task 3.0 in stage 8.0 (TID 29)
+26/12/17 12:20:06 INFO Executor: Running task 6.0 in stage 8.0 (TID 32)
+26/12/17 12:20:06 INFO BlockManagerInfo: Removed broadcast_4_piece0 on fedora.fritz.box:39937 in memory (size: 12.1 KiB, free: 434.4 MiB)
+26/12/17 12:20:06 INFO BlockManagerInfo: Removed broadcast_3_piece0 on fedora.fritz.box:39937 in memory (size: 8.1 KiB, free: 434.4 MiB)
+26/12/17 12:20:07 INFO PythonRunner: Times: total = 964, boot = -1423, init = 1693, finish = 694
+26/12/17 12:20:07 INFO Executor: Finished task 6.0 in stage 8.0 (TID 32). 2886 bytes result sent to driver
+26/12/17 12:20:07 INFO PythonRunner: Times: total = 1066, boot = -1487, init = 1890, finish = 663
+26/12/17 12:20:07 INFO TaskSetManager: Finished task 6.0 in stage 8.0 (TID 32) in 1084 ms on fedora.fritz.box (executor driver) (1/8)
+26/12/17 12:20:07 INFO Executor: Finished task 1.0 in stage 8.0 (TID 27). 2886 bytes result sent to driver
+26/12/17 12:20:07 INFO TaskSetManager: Finished task 1.0 in stage 8.0 (TID 27) in 1165 ms on fedora.fritz.box (executor driver) (2/8)
+26/12/17 12:20:07 INFO PythonRunner: Times: total = 1147, boot = -1485, init = 1847, finish = 785
+26/12/17 12:20:07 INFO PythonRunner: Times: total = 1172, boot = -1474, init = 1903, finish = 743
+26/12/17 12:20:07 INFO PythonRunner: Times: total = 1187, boot = -1622, init = 2121, finish = 688
+26/12/17 12:20:07 INFO Executor: Finished task 3.0 in stage 8.0 (TID 29). 2886 bytes result sent to driver
+26/12/17 12:20:07 INFO TaskSetManager: Finished task 3.0 in stage 8.0 (TID 29) in 1236 ms on fedora.fritz.box (executor driver) (3/8)
+26/12/17 12:20:07 INFO PythonRunner: Times: total = 1224, boot = -1595, init = 1892, finish = 927
+26/12/17 12:20:07 INFO Executor: Finished task 2.0 in stage 8.0 (TID 28). 2929 bytes result sent to driver
+26/12/17 12:20:07 INFO TaskSetManager: Finished task 2.0 in stage 8.0 (TID 28) in 1267 ms on fedora.fritz.box (executor driver) (4/8)
+26/12/17 12:20:07 INFO Executor: Finished task 4.0 in stage 8.0 (TID 30). 2929 bytes result sent to driver
+26/12/17 12:20:07 INFO TaskSetManager: Finished task 4.0 in stage 8.0 (TID 30) in 1284 ms on fedora.fritz.box (executor driver) (5/8)
+26/12/17 12:20:07 INFO Executor: Finished task 5.0 in stage 8.0 (TID 31). 2929 bytes result sent to driver
+26/12/17 12:20:07 INFO TaskSetManager: Finished task 5.0 in stage 8.0 (TID 31) in 1292 ms on fedora.fritz.box (executor driver) (6/8)
+26/12/17 12:20:07 INFO PythonRunner: Times: total = 1284, boot = -1411, init = 1894, finish = 801
+26/12/17 12:20:07 INFO Executor: Finished task 0.0 in stage 8.0 (TID 26). 2886 bytes result sent to driver
+26/12/17 12:20:07 INFO TaskSetManager: Finished task 0.0 in stage 8.0 (TID 26) in 1346 ms on fedora.fritz.box (executor driver) (7/8)
+26/12/17 12:20:07 INFO PythonRunner: Times: total = 1359, boot = -1526, init = 1948, finish = 937
+26/12/17 12:20:07 INFO Executor: Finished task 7.0 in stage 8.0 (TID 33). 2886 bytes result sent to driver
+26/12/17 12:20:07 INFO TaskSetManager: Finished task 7.0 in stage 8.0 (TID 33) in 1398 ms on fedora.fritz.box (executor driver) (8/8)
+26/12/17 12:20:07 INFO TaskSchedulerImpl: Removed TaskSet 8.0, whose tasks have all completed, from pool 
+26/12/17 12:20:07 INFO DAGScheduler: ShuffleMapStage 8 (first at /home/schulien/academics/thesis/Sparkly-Thesis/sparkly/utils.py:469) finished in 1.415 s
+26/12/17 12:20:07 INFO DAGScheduler: looking for newly runnable stages
+26/12/17 12:20:07 INFO DAGScheduler: running: Set()
+26/12/17 12:20:07 INFO DAGScheduler: waiting: Set()
+26/12/17 12:20:07 INFO DAGScheduler: failed: Set()
+26/12/17 12:20:07 INFO ShufflePartitionsUtil: For shuffle(2), advisory target size: 67108864, actual target size 1048576, minimum partition size: 1048576
+26/12/17 12:20:07 INFO DAGScheduler: Registering RDD 33 (first at /home/schulien/academics/thesis/Sparkly-Thesis/sparkly/utils.py:469) as input to shuffle 3
+26/12/17 12:20:07 INFO DAGScheduler: Got map stage job 6 (first at /home/schulien/academics/thesis/Sparkly-Thesis/sparkly/utils.py:469) with 1 output partitions
+26/12/17 12:20:07 INFO DAGScheduler: Final stage: ShuffleMapStage 10 (first at /home/schulien/academics/thesis/Sparkly-Thesis/sparkly/utils.py:469)
+26/12/17 12:20:07 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 9)
+26/12/17 12:20:07 INFO DAGScheduler: Missing parents: List()
+26/12/17 12:20:07 INFO DAGScheduler: Submitting ShuffleMapStage 10 (MapPartitionsRDD[33] at first at /home/schulien/academics/thesis/Sparkly-Thesis/sparkly/utils.py:469), which has no missing parents
+26/12/17 12:20:07 INFO MemoryStore: Block broadcast_6 stored as values in memory (estimated size 49.7 KiB, free 434.2 MiB)
+26/12/17 12:20:07 INFO MemoryStore: Block broadcast_6_piece0 stored as bytes in memory (estimated size 22.5 KiB, free 434.2 MiB)
+26/12/17 12:20:07 INFO BlockManagerInfo: Added broadcast_6_piece0 in memory on fedora.fritz.box:39937 (size: 22.5 KiB, free: 434.3 MiB)
+26/12/17 12:20:07 INFO SparkContext: Created broadcast 6 from broadcast at DAGScheduler.scala:1585
+26/12/17 12:20:07 INFO DAGScheduler: Submitting 1 missing tasks from ShuffleMapStage 10 (MapPartitionsRDD[33] at first at /home/schulien/academics/thesis/Sparkly-Thesis/sparkly/utils.py:469) (first 15 tasks are for partitions Vector(0))
+26/12/17 12:20:07 INFO TaskSchedulerImpl: Adding task set 10.0 with 1 tasks resource profile 0
+26/12/17 12:20:07 INFO TaskSetManager: Starting task 0.0 in stage 10.0 (TID 34) (fedora.fritz.box, executor driver, partition 0, NODE_LOCAL, 8988 bytes) 
+26/12/17 12:20:07 INFO Executor: Running task 0.0 in stage 10.0 (TID 34)
+26/12/17 12:20:07 INFO ShuffleBlockFetcherIterator: Getting 8 (58.4 KiB) non-empty blocks including 8 (58.4 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/17 12:20:07 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 1 ms
+26/12/17 12:20:07 INFO Executor: Finished task 0.0 in stage 10.0 (TID 34). 5716 bytes result sent to driver
+26/12/17 12:20:07 INFO TaskSetManager: Finished task 0.0 in stage 10.0 (TID 34) in 32 ms on fedora.fritz.box (executor driver) (1/1)
+26/12/17 12:20:07 INFO TaskSchedulerImpl: Removed TaskSet 10.0, whose tasks have all completed, from pool 
+26/12/17 12:20:07 INFO DAGScheduler: ShuffleMapStage 10 (first at /home/schulien/academics/thesis/Sparkly-Thesis/sparkly/utils.py:469) finished in 0.044 s
+26/12/17 12:20:07 INFO DAGScheduler: looking for newly runnable stages
+26/12/17 12:20:07 INFO DAGScheduler: running: Set()
+26/12/17 12:20:07 INFO DAGScheduler: waiting: Set()
+26/12/17 12:20:07 INFO DAGScheduler: failed: Set()
+26/12/17 12:20:07 INFO SparkContext: Starting job: first at /home/schulien/academics/thesis/Sparkly-Thesis/sparkly/utils.py:469
+26/12/17 12:20:07 INFO DAGScheduler: Got job 7 (first at /home/schulien/academics/thesis/Sparkly-Thesis/sparkly/utils.py:469) with 1 output partitions
+26/12/17 12:20:07 INFO DAGScheduler: Final stage: ResultStage 13 (first at /home/schulien/academics/thesis/Sparkly-Thesis/sparkly/utils.py:469)
+26/12/17 12:20:07 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 12)
+26/12/17 12:20:07 INFO DAGScheduler: Missing parents: List()
+26/12/17 12:20:07 INFO DAGScheduler: Submitting ResultStage 13 (MapPartitionsRDD[36] at first at /home/schulien/academics/thesis/Sparkly-Thesis/sparkly/utils.py:469), which has no missing parents
+26/12/17 12:20:07 INFO MemoryStore: Block broadcast_7 stored as values in memory (estimated size 13.3 KiB, free 434.2 MiB)
+26/12/17 12:20:07 INFO MemoryStore: Block broadcast_7_piece0 stored as bytes in memory (estimated size 6.2 KiB, free 434.2 MiB)
+26/12/17 12:20:07 INFO BlockManagerInfo: Added broadcast_7_piece0 in memory on fedora.fritz.box:39937 (size: 6.2 KiB, free: 434.3 MiB)
+26/12/17 12:20:07 INFO SparkContext: Created broadcast 7 from broadcast at DAGScheduler.scala:1585
+26/12/17 12:20:07 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 13 (MapPartitionsRDD[36] at first at /home/schulien/academics/thesis/Sparkly-Thesis/sparkly/utils.py:469) (first 15 tasks are for partitions Vector(0))
+26/12/17 12:20:07 INFO TaskSchedulerImpl: Adding task set 13.0 with 1 tasks resource profile 0
+26/12/17 12:20:07 INFO TaskSetManager: Starting task 0.0 in stage 13.0 (TID 35) (fedora.fritz.box, executor driver, partition 0, NODE_LOCAL, 8999 bytes) 
+26/12/17 12:20:07 INFO Executor: Running task 0.0 in stage 13.0 (TID 35)
+26/12/17 12:20:07 INFO ShuffleBlockFetcherIterator: Getting 1 (66.0 B) non-empty blocks including 1 (66.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/17 12:20:07 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/17 12:20:07 INFO Executor: Finished task 0.0 in stage 13.0 (TID 35). 3996 bytes result sent to driver
+26/12/17 12:20:07 INFO TaskSetManager: Finished task 0.0 in stage 13.0 (TID 35) in 8 ms on fedora.fritz.box (executor driver) (1/1)
+26/12/17 12:20:07 INFO TaskSchedulerImpl: Removed TaskSet 13.0, whose tasks have all completed, from pool 
+26/12/17 12:20:07 INFO DAGScheduler: ResultStage 13 (first at /home/schulien/academics/thesis/Sparkly-Thesis/sparkly/utils.py:469) finished in 0.017 s
+26/12/17 12:20:07 INFO DAGScheduler: Job 7 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/17 12:20:07 INFO TaskSchedulerImpl: Killing all running tasks in stage 13: Stage finished
+26/12/17 12:20:07 INFO DAGScheduler: Job 7 finished: first at /home/schulien/academics/thesis/Sparkly-Thesis/sparkly/utils.py:469, took 0.023056 s
+26/12/17 12:20:07 INFO SparkContext: Added file /tmp/lucene_indexasec0z86.zip at file:/tmp/lucene_indexasec0z86.zip with timestamp 1797506407621
+26/12/17 12:20:07 INFO Utils: Copying /tmp/lucene_indexasec0z86.zip to /tmp/spark-9bc85610-2594-4ac5-86a1-b675798d7600/userFiles-a19d38c2-d485-4f35-b015-36c154fff116/lucene_indexasec0z86.zip
+26/12/17 12:20:07 INFO CodeGenerator: Code generated in 8.573947 ms
+26/12/17 12:20:07 INFO DAGScheduler: Registering RDD 38 (count at NativeMethodAccessorImpl.java:0) as input to shuffle 4
+26/12/17 12:20:07 INFO DAGScheduler: Got map stage job 8 (count at NativeMethodAccessorImpl.java:0) with 8 output partitions
+26/12/17 12:20:07 INFO DAGScheduler: Final stage: ShuffleMapStage 14 (count at NativeMethodAccessorImpl.java:0)
+26/12/17 12:20:07 INFO DAGScheduler: Parents of final stage: List()
+26/12/17 12:20:07 INFO DAGScheduler: Missing parents: List()
+26/12/17 12:20:07 INFO DAGScheduler: Submitting ShuffleMapStage 14 (MapPartitionsRDD[38] at count at NativeMethodAccessorImpl.java:0), which has no missing parents
+26/12/17 12:20:07 INFO MemoryStore: Block broadcast_8 stored as values in memory (estimated size 15.4 KiB, free 434.2 MiB)
+26/12/17 12:20:07 INFO MemoryStore: Block broadcast_8_piece0 stored as bytes in memory (estimated size 8.1 KiB, free 434.2 MiB)
+26/12/17 12:20:07 INFO BlockManagerInfo: Added broadcast_8_piece0 in memory on fedora.fritz.box:39937 (size: 8.1 KiB, free: 434.3 MiB)
+26/12/17 12:20:07 INFO SparkContext: Created broadcast 8 from broadcast at DAGScheduler.scala:1585
+26/12/17 12:20:07 INFO DAGScheduler: Submitting 8 missing tasks from ShuffleMapStage 14 (MapPartitionsRDD[38] at count at NativeMethodAccessorImpl.java:0) (first 15 tasks are for partitions Vector(0, 1, 2, 3, 4, 5, 6, 7))
+26/12/17 12:20:07 INFO TaskSchedulerImpl: Adding task set 14.0 with 8 tasks resource profile 0
+26/12/17 12:20:07 INFO TaskSetManager: Starting task 0.0 in stage 14.0 (TID 36) (fedora.fritz.box, executor driver, partition 0, PROCESS_LOCAL, 21590 bytes) 
+26/12/17 12:20:07 INFO TaskSetManager: Starting task 1.0 in stage 14.0 (TID 37) (fedora.fritz.box, executor driver, partition 1, PROCESS_LOCAL, 22182 bytes) 
+26/12/17 12:20:07 INFO TaskSetManager: Starting task 2.0 in stage 14.0 (TID 38) (fedora.fritz.box, executor driver, partition 2, PROCESS_LOCAL, 22570 bytes) 
+26/12/17 12:20:07 INFO TaskSetManager: Starting task 3.0 in stage 14.0 (TID 39) (fedora.fritz.box, executor driver, partition 3, PROCESS_LOCAL, 22603 bytes) 
+26/12/17 12:20:07 INFO TaskSetManager: Starting task 4.0 in stage 14.0 (TID 40) (fedora.fritz.box, executor driver, partition 4, PROCESS_LOCAL, 26644 bytes) 
+26/12/17 12:20:07 INFO TaskSetManager: Starting task 5.0 in stage 14.0 (TID 41) (fedora.fritz.box, executor driver, partition 5, PROCESS_LOCAL, 23148 bytes) 
+26/12/17 12:20:07 INFO TaskSetManager: Starting task 6.0 in stage 14.0 (TID 42) (fedora.fritz.box, executor driver, partition 6, PROCESS_LOCAL, 24985 bytes) 
+26/12/17 12:20:07 INFO TaskSetManager: Starting task 7.0 in stage 14.0 (TID 43) (fedora.fritz.box, executor driver, partition 7, PROCESS_LOCAL, 25712 bytes) 
+26/12/17 12:20:07 INFO Executor: Running task 0.0 in stage 14.0 (TID 36)
+26/12/17 12:20:07 INFO Executor: Running task 2.0 in stage 14.0 (TID 38)
+26/12/17 12:20:07 INFO Executor: Running task 4.0 in stage 14.0 (TID 40)
+26/12/17 12:20:07 INFO Executor: Running task 3.0 in stage 14.0 (TID 39)
+26/12/17 12:20:07 INFO Executor: Running task 5.0 in stage 14.0 (TID 41)
+26/12/17 12:20:07 INFO Executor: Running task 7.0 in stage 14.0 (TID 43)
+26/12/17 12:20:07 INFO Executor: Running task 6.0 in stage 14.0 (TID 42)
+26/12/17 12:20:07 INFO Executor: Running task 1.0 in stage 14.0 (TID 37)
+26/12/17 12:20:07 INFO Executor: Fetching file:/tmp/lucene_indexasec0z86.zip with timestamp 1797506407621
+26/12/17 12:20:07 INFO Utils: /tmp/lucene_indexasec0z86.zip has been previously copied to /tmp/spark-9bc85610-2594-4ac5-86a1-b675798d7600/userFiles-a19d38c2-d485-4f35-b015-36c154fff116/lucene_indexasec0z86.zip
+26/12/17 12:20:07 INFO CodeGenerator: Code generated in 37.010923 ms
+26/12/17 12:20:07 INFO CodeGenerator: Code generated in 45.537489 ms
+26/12/17 12:20:08 INFO PythonRunner: Times: total = 908, boot = -3194, init = 3462, finish = 640
+26/12/17 12:20:08 INFO Executor: Finished task 2.0 in stage 14.0 (TID 38). 2140 bytes result sent to driver
+26/12/17 12:20:08 INFO TaskSetManager: Finished task 2.0 in stage 14.0 (TID 38) in 964 ms on fedora.fritz.box (executor driver) (1/8)
+26/12/17 12:20:08 INFO PythonRunner: Times: total = 990, boot = -3139, init = 3475, finish = 654
+26/12/17 12:20:08 INFO Executor: Finished task 5.0 in stage 14.0 (TID 41). 2140 bytes result sent to driver
+26/12/17 12:20:08 INFO TaskSetManager: Finished task 5.0 in stage 14.0 (TID 41) in 1056 ms on fedora.fritz.box (executor driver) (2/8)
+26/12/17 12:20:08 INFO PythonRunner: Times: total = 1026, boot = -3167, init = 3464, finish = 729
+26/12/17 12:20:08 INFO Executor: Finished task 3.0 in stage 14.0 (TID 39). 2140 bytes result sent to driver
+26/12/17 12:20:08 INFO TaskSetManager: Finished task 3.0 in stage 14.0 (TID 39) in 1079 ms on fedora.fritz.box (executor driver) (3/8)
+26/12/17 12:20:08 INFO PythonRunner: Times: total = 1060, boot = -3162, init = 3567, finish = 655
+26/12/17 12:20:08 INFO PythonRunner: Times: total = 1065, boot = -3235, init = 3572, finish = 728
+26/12/17 12:20:08 INFO PythonRunner: Times: total = 1063, boot = -3231, init = 3546, finish = 748
+26/12/17 12:20:08 INFO Executor: Finished task 7.0 in stage 14.0 (TID 43). 2140 bytes result sent to driver
+26/12/17 12:20:08 INFO Executor: Finished task 0.0 in stage 14.0 (TID 36). 2140 bytes result sent to driver
+26/12/17 12:20:08 INFO TaskSetManager: Finished task 7.0 in stage 14.0 (TID 43) in 1112 ms on fedora.fritz.box (executor driver) (4/8)
+26/12/17 12:20:08 INFO Executor: Finished task 4.0 in stage 14.0 (TID 40). 2140 bytes result sent to driver
+26/12/17 12:20:08 INFO TaskSetManager: Finished task 0.0 in stage 14.0 (TID 36) in 1118 ms on fedora.fritz.box (executor driver) (5/8)
+26/12/17 12:20:08 INFO TaskSetManager: Finished task 4.0 in stage 14.0 (TID 40) in 1122 ms on fedora.fritz.box (executor driver) (6/8)
+26/12/17 12:20:09 INFO PythonRunner: Times: total = 1150, boot = -3172, init = 3591, finish = 731
+26/12/17 12:20:09 INFO Executor: Finished task 1.0 in stage 14.0 (TID 37). 2140 bytes result sent to driver
+26/12/17 12:20:09 INFO TaskSetManager: Finished task 1.0 in stage 14.0 (TID 37) in 1196 ms on fedora.fritz.box (executor driver) (7/8)
+26/12/17 12:20:09 INFO PythonRunner: Times: total = 1171, boot = -3184, init = 3614, finish = 741
+26/12/17 12:20:09 INFO Executor: Finished task 6.0 in stage 14.0 (TID 42). 2183 bytes result sent to driver
+26/12/17 12:20:09 INFO TaskSetManager: Finished task 6.0 in stage 14.0 (TID 42) in 1217 ms on fedora.fritz.box (executor driver) (8/8)
+26/12/17 12:20:09 INFO TaskSchedulerImpl: Removed TaskSet 14.0, whose tasks have all completed, from pool 
+26/12/17 12:20:09 INFO DAGScheduler: ShuffleMapStage 14 (count at NativeMethodAccessorImpl.java:0) finished in 1.230 s
+26/12/17 12:20:09 INFO DAGScheduler: looking for newly runnable stages
+26/12/17 12:20:09 INFO DAGScheduler: running: Set()
+26/12/17 12:20:09 INFO DAGScheduler: waiting: Set()
+26/12/17 12:20:09 INFO DAGScheduler: failed: Set()
+26/12/17 12:20:09 INFO DAGScheduler: Got job 9 (count at NativeMethodAccessorImpl.java:0) with 2 output partitions
+26/12/17 12:20:09 INFO DAGScheduler: Final stage: ResultStage 16 (count at NativeMethodAccessorImpl.java:0)
+26/12/17 12:20:09 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 15)
+26/12/17 12:20:09 INFO DAGScheduler: Missing parents: List()
+26/12/17 12:20:09 INFO DAGScheduler: Submitting ResultStage 16 (AdaptiveSparkPlan isFinalPlan=false
++- MapInPandas <lambda>(name#9, _id#8L)#79, [id2#80L, id1_list#81, scores#82, search_time#83], false
+   +- Exchange hashpartitioning(_id#8L, 2), REPARTITION_BY_NUM, [plan_id=181]
+      +- Project [name#9, _id#8L]
+         +- Scan ExistingRDD[_id#8L,name#9,description#10,price#11]
+ MapPartitionsRDD[42] at count at NativeMethodAccessorImpl.java:0), which has no missing parents
+26/12/17 12:20:09 INFO MemoryStore: Block broadcast_9 stored as values in memory (estimated size 17.1 KiB, free 434.2 MiB)
+26/12/17 12:20:09 INFO MemoryStore: Block broadcast_9_piece0 stored as bytes in memory (estimated size 8.9 KiB, free 434.2 MiB)
+26/12/17 12:20:09 INFO BlockManagerInfo: Added broadcast_9_piece0 in memory on fedora.fritz.box:39937 (size: 8.9 KiB, free: 434.3 MiB)
+26/12/17 12:20:09 INFO SparkContext: Created broadcast 9 from broadcast at DAGScheduler.scala:1585
+26/12/17 12:20:09 INFO DAGScheduler: Submitting 2 missing tasks from ResultStage 16 (AdaptiveSparkPlan isFinalPlan=false
++- MapInPandas <lambda>(name#9, _id#8L)#79, [id2#80L, id1_list#81, scores#82, search_time#83], false
+   +- Exchange hashpartitioning(_id#8L, 2), REPARTITION_BY_NUM, [plan_id=181]
+      +- Project [name#9, _id#8L]
+         +- Scan ExistingRDD[_id#8L,name#9,description#10,price#11]
+ MapPartitionsRDD[42] at count at NativeMethodAccessorImpl.java:0) (first 15 tasks are for partitions Vector(0, 1))
+26/12/17 12:20:09 INFO TaskSchedulerImpl: Adding task set 16.0 with 2 tasks resource profile 0
+26/12/17 12:20:09 INFO BlockManagerInfo: Removed broadcast_7_piece0 on fedora.fritz.box:39937 in memory (size: 6.2 KiB, free: 434.3 MiB)
+26/12/17 12:20:09 INFO TaskSetManager: Starting task 0.0 in stage 16.0 (TID 44) (fedora.fritz.box, executor driver, partition 0, NODE_LOCAL, 9160 bytes) 
+26/12/17 12:20:09 INFO TaskSetManager: Starting task 1.0 in stage 16.0 (TID 45) (fedora.fritz.box, executor driver, partition 1, NODE_LOCAL, 9160 bytes) 
+26/12/17 12:20:09 INFO Executor: Running task 0.0 in stage 16.0 (TID 44)
+26/12/17 12:20:09 INFO Executor: Running task 1.0 in stage 16.0 (TID 45)
+26/12/17 12:20:09 INFO BlockManagerInfo: Removed broadcast_6_piece0 on fedora.fritz.box:39937 in memory (size: 22.5 KiB, free: 434.3 MiB)
+26/12/17 12:20:09 INFO BlockManagerInfo: Removed broadcast_8_piece0 on fedora.fritz.box:39937 in memory (size: 8.1 KiB, free: 434.4 MiB)
+26/12/17 12:20:09 INFO BlockManagerInfo: Removed broadcast_5_piece0 on fedora.fritz.box:39937 in memory (size: 18.1 KiB, free: 434.4 MiB)
+26/12/17 12:20:09 INFO ShuffleBlockFetcherIterator: Getting 8 (26.4 KiB) non-empty blocks including 8 (26.4 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/17 12:20:09 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 1 ms
+26/12/17 12:20:09 INFO ShuffleBlockFetcherIterator: Getting 8 (29.6 KiB) non-empty blocks including 8 (29.6 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/17 12:20:09 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 1 ms
+26/12/17 12:20:09 INFO BaseAllocator: Debug mode disabled.
+26/12/17 12:20:09 INFO DefaultAllocationManagerOption: allocation manager type not specified, using netty as the default type
+26/12/17 12:20:09 INFO CheckAllocator: Using DefaultAllocationManager at memory-netty-12.0.1.jar!/org/apache/arrow/memory/DefaultAllocationManagerFactory.class
+26/12/17 12:20:10 INFO CodeGenerator: Code generated in 19.712015 ms
+26/12/17 12:20:15 INFO ArrowPythonRunner: Times: total = 6464, boot = 768, init = 2311, finish = 3385
+26/12/17 12:20:15 INFO ArrowPythonRunner: Times: total = 6718, boot = 763, init = 2316, finish = 3639
+26/12/17 12:20:15 INFO MemoryStore: Block rdd_42_0 stored as values in memory (estimated size 320.1 KiB, free 434.0 MiB)
+26/12/17 12:20:15 INFO BlockManagerInfo: Added rdd_42_0 in memory on fedora.fritz.box:39937 (size: 320.1 KiB, free: 434.1 MiB)
+26/12/17 12:20:15 INFO MemoryStore: Block rdd_42_1 stored as values in memory (estimated size 368.1 KiB, free 433.6 MiB)
+26/12/17 12:20:15 INFO BlockManagerInfo: Added rdd_42_1 in memory on fedora.fritz.box:39937 (size: 368.1 KiB, free: 433.7 MiB)
+26/12/17 12:20:16 INFO Executor: 1 block locks were not released by task 1.0 in stage 16.0 (TID 45)
+[rdd_42_1]
+26/12/17 12:20:16 INFO Executor: 1 block locks were not released by task 0.0 in stage 16.0 (TID 44)
+[rdd_42_0]
+26/12/17 12:20:16 INFO Executor: Finished task 1.0 in stage 16.0 (TID 45). 4353 bytes result sent to driver
+26/12/17 12:20:16 INFO Executor: Finished task 0.0 in stage 16.0 (TID 44). 4310 bytes result sent to driver
+26/12/17 12:20:16 INFO TaskSetManager: Finished task 1.0 in stage 16.0 (TID 45) in 6888 ms on fedora.fritz.box (executor driver) (1/2)
+26/12/17 12:20:16 INFO TaskSetManager: Finished task 0.0 in stage 16.0 (TID 44) in 6894 ms on fedora.fritz.box (executor driver) (2/2)
+26/12/17 12:20:16 INFO TaskSchedulerImpl: Removed TaskSet 16.0, whose tasks have all completed, from pool 
+26/12/17 12:20:16 INFO DAGScheduler: ResultStage 16 (count at NativeMethodAccessorImpl.java:0) finished in 6.931 s
+26/12/17 12:20:16 INFO DAGScheduler: Job 9 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/17 12:20:16 INFO TaskSchedulerImpl: Killing all running tasks in stage 16: Stage finished
+26/12/17 12:20:16 INFO CodeGenerator: Code generated in 13.518925 ms
+26/12/17 12:20:16 INFO DAGScheduler: Registering RDD 47 (count at NativeMethodAccessorImpl.java:0) as input to shuffle 5
+26/12/17 12:20:16 INFO DAGScheduler: Got map stage job 10 (count at NativeMethodAccessorImpl.java:0) with 2 output partitions
+26/12/17 12:20:16 INFO DAGScheduler: Final stage: ShuffleMapStage 18 (count at NativeMethodAccessorImpl.java:0)
+26/12/17 12:20:16 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 17)
+26/12/17 12:20:16 INFO DAGScheduler: Missing parents: List()
+26/12/17 12:20:16 INFO DAGScheduler: Submitting ShuffleMapStage 18 (MapPartitionsRDD[47] at count at NativeMethodAccessorImpl.java:0), which has no missing parents
+26/12/17 12:20:16 INFO MemoryStore: Block broadcast_10 stored as values in memory (estimated size 23.3 KiB, free 433.6 MiB)
+26/12/17 12:20:16 INFO MemoryStore: Block broadcast_10_piece0 stored as bytes in memory (estimated size 11.3 KiB, free 433.6 MiB)
+26/12/17 12:20:16 INFO BlockManagerInfo: Added broadcast_10_piece0 in memory on fedora.fritz.box:39937 (size: 11.3 KiB, free: 433.7 MiB)
+26/12/17 12:20:16 INFO SparkContext: Created broadcast 10 from broadcast at DAGScheduler.scala:1585
+26/12/17 12:20:16 INFO DAGScheduler: Submitting 2 missing tasks from ShuffleMapStage 18 (MapPartitionsRDD[47] at count at NativeMethodAccessorImpl.java:0) (first 15 tasks are for partitions Vector(0, 1))
+26/12/17 12:20:16 INFO TaskSchedulerImpl: Adding task set 18.0 with 2 tasks resource profile 0
+26/12/17 12:20:16 INFO TaskSetManager: Starting task 0.0 in stage 18.0 (TID 46) (fedora.fritz.box, executor driver, partition 0, PROCESS_LOCAL, 9149 bytes) 
+26/12/17 12:20:16 INFO TaskSetManager: Starting task 1.0 in stage 18.0 (TID 47) (fedora.fritz.box, executor driver, partition 1, PROCESS_LOCAL, 9149 bytes) 
+26/12/17 12:20:16 INFO Executor: Running task 0.0 in stage 18.0 (TID 46)
+26/12/17 12:20:16 INFO Executor: Running task 1.0 in stage 18.0 (TID 47)
+26/12/17 12:20:16 INFO BlockManager: Found block rdd_42_0 locally
+26/12/17 12:20:16 INFO BlockManager: Found block rdd_42_1 locally
+26/12/17 12:20:16 INFO CodeGenerator: Code generated in 9.591503 ms
+26/12/17 12:20:16 INFO CodeGenerator: Code generated in 15.199305 ms
+26/12/17 12:20:16 INFO CodeGenerator: Code generated in 9.018191 ms
+26/12/17 12:20:16 INFO Executor: Finished task 0.0 in stage 18.0 (TID 46). 4267 bytes result sent to driver
+26/12/17 12:20:16 INFO Executor: Finished task 1.0 in stage 18.0 (TID 47). 4267 bytes result sent to driver
+26/12/17 12:20:16 INFO TaskSetManager: Finished task 0.0 in stage 18.0 (TID 46) in 94 ms on fedora.fritz.box (executor driver) (1/2)
+26/12/17 12:20:16 INFO TaskSetManager: Finished task 1.0 in stage 18.0 (TID 47) in 94 ms on fedora.fritz.box (executor driver) (2/2)
+26/12/17 12:20:16 INFO TaskSchedulerImpl: Removed TaskSet 18.0, whose tasks have all completed, from pool 
+26/12/17 12:20:16 INFO DAGScheduler: ShuffleMapStage 18 (count at NativeMethodAccessorImpl.java:0) finished in 0.116 s
+26/12/17 12:20:16 INFO DAGScheduler: looking for newly runnable stages
+26/12/17 12:20:16 INFO DAGScheduler: running: Set()
+26/12/17 12:20:16 INFO DAGScheduler: waiting: Set()
+26/12/17 12:20:16 INFO DAGScheduler: failed: Set()
+26/12/17 12:20:16 INFO CodeGenerator: Code generated in 10.437891 ms
+26/12/17 12:20:16 INFO SparkContext: Starting job: count at NativeMethodAccessorImpl.java:0
+26/12/17 12:20:16 INFO DAGScheduler: Got job 11 (count at NativeMethodAccessorImpl.java:0) with 1 output partitions
+26/12/17 12:20:16 INFO DAGScheduler: Final stage: ResultStage 21 (count at NativeMethodAccessorImpl.java:0)
+26/12/17 12:20:16 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 20)
+26/12/17 12:20:16 INFO DAGScheduler: Missing parents: List()
+26/12/17 12:20:16 INFO DAGScheduler: Submitting ResultStage 21 (MapPartitionsRDD[50] at count at NativeMethodAccessorImpl.java:0), which has no missing parents
+26/12/17 12:20:16 INFO MemoryStore: Block broadcast_11 stored as values in memory (estimated size 12.5 KiB, free 433.6 MiB)
+26/12/17 12:20:16 INFO MemoryStore: Block broadcast_11_piece0 stored as bytes in memory (estimated size 5.9 KiB, free 433.6 MiB)
+26/12/17 12:20:16 INFO BlockManagerInfo: Added broadcast_11_piece0 in memory on fedora.fritz.box:39937 (size: 5.9 KiB, free: 433.7 MiB)
+26/12/17 12:20:16 INFO SparkContext: Created broadcast 11 from broadcast at DAGScheduler.scala:1585
+26/12/17 12:20:16 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 21 (MapPartitionsRDD[50] at count at NativeMethodAccessorImpl.java:0) (first 15 tasks are for partitions Vector(0))
+26/12/17 12:20:16 INFO TaskSchedulerImpl: Adding task set 21.0 with 1 tasks resource profile 0
+26/12/17 12:20:16 INFO TaskSetManager: Starting task 0.0 in stage 21.0 (TID 48) (fedora.fritz.box, executor driver, partition 0, NODE_LOCAL, 9160 bytes) 
+26/12/17 12:20:16 INFO Executor: Running task 0.0 in stage 21.0 (TID 48)
+26/12/17 12:20:16 INFO ShuffleBlockFetcherIterator: Getting 2 (120.0 B) non-empty blocks including 2 (120.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/17 12:20:16 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/17 12:20:16 INFO CodeGenerator: Code generated in 10.025827 ms
+26/12/17 12:20:16 INFO Executor: Finished task 0.0 in stage 21.0 (TID 48). 3995 bytes result sent to driver
+26/12/17 12:20:16 INFO TaskSetManager: Finished task 0.0 in stage 21.0 (TID 48) in 21 ms on fedora.fritz.box (executor driver) (1/1)
+26/12/17 12:20:16 INFO TaskSchedulerImpl: Removed TaskSet 21.0, whose tasks have all completed, from pool 
+26/12/17 12:20:16 INFO DAGScheduler: ResultStage 21 (count at NativeMethodAccessorImpl.java:0) finished in 0.028 s
+26/12/17 12:20:16 INFO DAGScheduler: Job 11 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/17 12:20:16 INFO TaskSchedulerImpl: Killing all running tasks in stage 21: Stage finished
+26/12/17 12:20:16 INFO DAGScheduler: Job 11 finished: count at NativeMethodAccessorImpl.java:0, took 0.031896 s
+26/12/17 12:20:16 INFO CodeGenerator: Code generated in 12.639286 ms
+26/12/17 12:20:16 INFO SparkContext: Starting job: showString at NativeMethodAccessorImpl.java:0
+26/12/17 12:20:16 INFO DAGScheduler: Got job 12 (showString at NativeMethodAccessorImpl.java:0) with 1 output partitions
+26/12/17 12:20:16 INFO DAGScheduler: Final stage: ResultStage 23 (showString at NativeMethodAccessorImpl.java:0)
+26/12/17 12:20:16 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 22)
+26/12/17 12:20:16 INFO DAGScheduler: Missing parents: List()
+26/12/17 12:20:16 INFO DAGScheduler: Submitting ResultStage 23 (MapPartitionsRDD[55] at showString at NativeMethodAccessorImpl.java:0), which has no missing parents
+26/12/17 12:20:16 INFO MemoryStore: Block broadcast_12 stored as values in memory (estimated size 25.4 KiB, free 433.6 MiB)
+26/12/17 12:20:16 INFO MemoryStore: Block broadcast_12_piece0 stored as bytes in memory (estimated size 11.6 KiB, free 433.6 MiB)
+26/12/17 12:20:16 INFO BlockManagerInfo: Added broadcast_12_piece0 in memory on fedora.fritz.box:39937 (size: 11.6 KiB, free: 433.7 MiB)
+26/12/17 12:20:16 INFO SparkContext: Created broadcast 12 from broadcast at DAGScheduler.scala:1585
+26/12/17 12:20:16 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 23 (MapPartitionsRDD[55] at showString at NativeMethodAccessorImpl.java:0) (first 15 tasks are for partitions Vector(0))
+26/12/17 12:20:16 INFO TaskSchedulerImpl: Adding task set 23.0 with 1 tasks resource profile 0
+26/12/17 12:20:16 INFO TaskSetManager: Starting task 0.0 in stage 23.0 (TID 49) (fedora.fritz.box, executor driver, partition 0, PROCESS_LOCAL, 9160 bytes) 
+26/12/17 12:20:16 INFO Executor: Running task 0.0 in stage 23.0 (TID 49)
+26/12/17 12:20:16 INFO BlockManager: Found block rdd_42_0 locally
+26/12/17 12:20:16 INFO CodeGenerator: Code generated in 14.395286 ms
+26/12/17 12:20:16 INFO CodeGenerator: Code generated in 10.704359 ms
+26/12/17 12:20:16 INFO Executor: 1 block locks were not released by task 0.0 in stage 23.0 (TID 49)
+[rdd_42_0]
+26/12/17 12:20:16 INFO Executor: Finished task 0.0 in stage 23.0 (TID 49). 15196 bytes result sent to driver
+26/12/17 12:20:16 INFO TaskSetManager: Finished task 0.0 in stage 23.0 (TID 49) in 46 ms on fedora.fritz.box (executor driver) (1/1)
+26/12/17 12:20:16 INFO TaskSchedulerImpl: Removed TaskSet 23.0, whose tasks have all completed, from pool 
+26/12/17 12:20:16 INFO DAGScheduler: ResultStage 23 (showString at NativeMethodAccessorImpl.java:0) finished in 0.053 s
+26/12/17 12:20:16 INFO DAGScheduler: Job 12 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/17 12:20:16 INFO TaskSchedulerImpl: Killing all running tasks in stage 23: Stage finished
+26/12/17 12:20:16 INFO DAGScheduler: Job 12 finished: showString at NativeMethodAccessorImpl.java:0, took 0.057575 s
+26/12/17 12:20:17 INFO CodeGenerator: Code generated in 8.694047 ms
++---+--------------------+--------------------+------------+
+|id2|            id1_list|              scores| search_time|
++---+--------------------+--------------------+------------+
+|  2|[958, 435, 106, 1...|[47.903133, 44.50...| 0.044797897|
+|  4|[160, 958, 100, 2...|[35.413673, 34.34...| 0.014937162|
+|  5|[827, 863, 854, 8...|[41.82742, 14.879...| 0.016144514|
+|  8|[1025, 134, 1028,...|[51.329067, 45.85...| 0.009239435|
+| 12|[218, 1032, 478, ...|[66.93994, 14.110...| 0.009503603|
+| 14|[214, 237, 97, 10...|[32.106255, 28.42...|0.0038146973|
+| 15|[823, 1013, 1078,...|[45.69255, 13.733...| 0.006972313|
+| 16|[59, 218, 1058, 4...|[49.37832, 15.948...|0.0060241222|
+| 17|[1080, 462, 344, ...|[51.54556, 35.020...| 0.005609989|
+| 18|[99, 1019, 89, 93...|[33.995117, 18.18...|0.0061109066|
+| 19|[826, 462, 134, 1...|[22.75285, 14.891...|0.0072550774|
+| 23|[443, 453, 458, 1...|[17.952843, 17.78...| 0.005243063|
+| 24|[407, 116, 295, 1...|[53.860977, 36.85...|  0.00854063|
+| 25|[116, 407, 295, 1...|[67.21743, 35.963...|0.0052292347|
+| 26|[100, 288, 435, 1...|[68.347336, 42.90...| 0.004745245|
+| 27|[127, 128, 192, 2...|[22.009657, 21.45...|0.0036420822|
+| 28|[128, 127, 138, 1...|[30.229275, 18.63...|0.0050241947|
+| 29|[126, 585, 217, 1...|[39.84999, 23.603...| 0.006474018|
+| 30|[217, 138, 127, 1...|[17.404747, 15.63...|0.0064857006|
+| 31|[430, 82, 1043, 1...|[46.967255, 21.37...| 0.006924629|
++---+--------------------+--------------------+------------+
+only showing top 20 rows
+
+26/12/17 12:20:17 INFO CodeGenerator: Code generated in 8.620165 ms
+26/12/17 12:20:17 INFO DefaultCachedBatchSerializer: Predicate isnotnull(id1_list#81) generates partition filter: ((id1_list.count#420 - id1_list.nullCount#419) > 0)
+26/12/17 12:20:17 INFO SparkContext: Starting job: $anonfun$withThreadLocalCaptured$1 at FutureTask.java:264
+26/12/17 12:20:17 INFO DAGScheduler: Got job 13 ($anonfun$withThreadLocalCaptured$1 at FutureTask.java:264) with 2 output partitions
+26/12/17 12:20:17 INFO DAGScheduler: Final stage: ResultStage 25 ($anonfun$withThreadLocalCaptured$1 at FutureTask.java:264)
+26/12/17 12:20:17 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 24)
+26/12/17 12:20:17 INFO DAGScheduler: Missing parents: List()
+26/12/17 12:20:17 INFO DAGScheduler: Submitting ResultStage 25 (MapPartitionsRDD[65] at $anonfun$withThreadLocalCaptured$1 at FutureTask.java:264), which has no missing parents
+26/12/17 12:20:17 INFO MemoryStore: Block broadcast_13 stored as values in memory (estimated size 33.3 KiB, free 433.5 MiB)
+26/12/17 12:20:17 INFO MemoryStore: Block broadcast_13_piece0 stored as bytes in memory (estimated size 15.7 KiB, free 433.5 MiB)
+26/12/17 12:20:17 INFO BlockManagerInfo: Added broadcast_13_piece0 in memory on fedora.fritz.box:39937 (size: 15.7 KiB, free: 433.7 MiB)
+26/12/17 12:20:17 INFO SparkContext: Created broadcast 13 from broadcast at DAGScheduler.scala:1585
+26/12/17 12:20:17 INFO DAGScheduler: Submitting 2 missing tasks from ResultStage 25 (MapPartitionsRDD[65] at $anonfun$withThreadLocalCaptured$1 at FutureTask.java:264) (first 15 tasks are for partitions Vector(0, 1))
+26/12/17 12:20:17 INFO TaskSchedulerImpl: Adding task set 25.0 with 2 tasks resource profile 0
+26/12/17 12:20:17 INFO TaskSetManager: Starting task 0.0 in stage 25.0 (TID 50) (fedora.fritz.box, executor driver, partition 0, PROCESS_LOCAL, 9160 bytes) 
+26/12/17 12:20:17 INFO TaskSetManager: Starting task 1.0 in stage 25.0 (TID 51) (fedora.fritz.box, executor driver, partition 1, PROCESS_LOCAL, 9160 bytes) 
+26/12/17 12:20:17 INFO Executor: Running task 0.0 in stage 25.0 (TID 50)
+26/12/17 12:20:17 INFO Executor: Running task 1.0 in stage 25.0 (TID 51)
+26/12/17 12:20:17 INFO BlockManager: Found block rdd_42_0 locally
+26/12/17 12:20:17 INFO BlockManager: Found block rdd_42_1 locally
+26/12/17 12:20:17 INFO CodeGenerator: Code generated in 3.909296 ms
+26/12/17 12:20:17 INFO CodeGenerator: Code generated in 9.564327 ms
+26/12/17 12:20:17 INFO CodeGenerator: Code generated in 8.209062 ms
+26/12/17 12:20:17 INFO Executor: Finished task 1.0 in stage 25.0 (TID 51). 198853 bytes result sent to driver
+26/12/17 12:20:17 INFO TaskSetManager: Finished task 1.0 in stage 25.0 (TID 51) in 67 ms on fedora.fritz.box (executor driver) (1/2)
+26/12/17 12:20:17 INFO Executor: Finished task 0.0 in stage 25.0 (TID 50). 173083 bytes result sent to driver
+26/12/17 12:20:17 INFO TaskSetManager: Finished task 0.0 in stage 25.0 (TID 50) in 71 ms on fedora.fritz.box (executor driver) (2/2)
+26/12/17 12:20:17 INFO TaskSchedulerImpl: Removed TaskSet 25.0, whose tasks have all completed, from pool 
+26/12/17 12:20:17 INFO DAGScheduler: ResultStage 25 ($anonfun$withThreadLocalCaptured$1 at FutureTask.java:264) finished in 0.080 s
+26/12/17 12:20:17 INFO DAGScheduler: Job 13 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/17 12:20:17 INFO TaskSchedulerImpl: Killing all running tasks in stage 25: Stage finished
+26/12/17 12:20:17 INFO DAGScheduler: Job 13 finished: $anonfun$withThreadLocalCaptured$1 at FutureTask.java:264, took 0.083783 s
+26/12/17 12:20:17 INFO CodeGenerator: Code generated in 9.113421 ms
+26/12/17 12:20:17 INFO MemoryStore: Block broadcast_14 stored as values in memory (estimated size 8.0 MiB, free 425.5 MiB)
+26/12/17 12:20:17 INFO MemoryStore: Block broadcast_14_piece0 stored as bytes in memory (estimated size 900.2 KiB, free 424.6 MiB)
+26/12/17 12:20:17 INFO BlockManagerInfo: Added broadcast_14_piece0 in memory on fedora.fritz.box:39937 (size: 900.2 KiB, free: 432.8 MiB)
+26/12/17 12:20:17 INFO SparkContext: Created broadcast 14 from $anonfun$withThreadLocalCaptured$1 at FutureTask.java:264
+26/12/17 12:20:17 INFO CodeGenerator: Code generated in 37.989473 ms
+26/12/17 12:20:17 INFO DAGScheduler: Registering RDD 67 (count at NativeMethodAccessorImpl.java:0) as input to shuffle 6
+26/12/17 12:20:17 INFO DAGScheduler: Got map stage job 14 (count at NativeMethodAccessorImpl.java:0) with 8 output partitions
+26/12/17 12:20:17 INFO DAGScheduler: Final stage: ShuffleMapStage 26 (count at NativeMethodAccessorImpl.java:0)
+26/12/17 12:20:17 INFO DAGScheduler: Parents of final stage: List()
+26/12/17 12:20:17 INFO DAGScheduler: Missing parents: List()
+26/12/17 12:20:17 INFO DAGScheduler: Submitting ShuffleMapStage 26 (MapPartitionsRDD[67] at count at NativeMethodAccessorImpl.java:0), which has no missing parents
+26/12/17 12:20:17 INFO MemoryStore: Block broadcast_15 stored as values in memory (estimated size 56.2 KiB, free 424.6 MiB)
+26/12/17 12:20:18 INFO MemoryStore: Block broadcast_15_piece0 stored as bytes in memory (estimated size 26.0 KiB, free 424.6 MiB)
+26/12/17 12:20:18 INFO BlockManagerInfo: Added broadcast_15_piece0 in memory on fedora.fritz.box:39937 (size: 26.0 KiB, free: 432.8 MiB)
+26/12/17 12:20:18 INFO BlockManagerInfo: Removed broadcast_10_piece0 on fedora.fritz.box:39937 in memory (size: 11.3 KiB, free: 432.8 MiB)
+26/12/17 12:20:18 INFO SparkContext: Created broadcast 15 from broadcast at DAGScheduler.scala:1585
+26/12/17 12:20:18 INFO DAGScheduler: Submitting 8 missing tasks from ShuffleMapStage 26 (MapPartitionsRDD[67] at count at NativeMethodAccessorImpl.java:0) (first 15 tasks are for partitions Vector(0, 1, 2, 3, 4, 5, 6, 7))
+26/12/17 12:20:18 INFO TaskSchedulerImpl: Adding task set 26.0 with 8 tasks resource profile 0
+26/12/17 12:20:18 INFO TaskSetManager: Starting task 0.0 in stage 26.0 (TID 52) (fedora.fritz.box, executor driver, partition 0, PROCESS_LOCAL, 10026 bytes) 
+26/12/17 12:20:18 INFO TaskSetManager: Starting task 1.0 in stage 26.0 (TID 53) (fedora.fritz.box, executor driver, partition 1, PROCESS_LOCAL, 10151 bytes) 
+26/12/17 12:20:18 INFO TaskSetManager: Starting task 2.0 in stage 26.0 (TID 54) (fedora.fritz.box, executor driver, partition 2, PROCESS_LOCAL, 10246 bytes) 
+26/12/17 12:20:18 INFO TaskSetManager: Starting task 3.0 in stage 26.0 (TID 55) (fedora.fritz.box, executor driver, partition 3, PROCESS_LOCAL, 10250 bytes) 
+26/12/17 12:20:18 INFO TaskSetManager: Starting task 4.0 in stage 26.0 (TID 56) (fedora.fritz.box, executor driver, partition 4, PROCESS_LOCAL, 10247 bytes) 
+26/12/17 12:20:18 INFO BlockManagerInfo: Removed broadcast_9_piece0 on fedora.fritz.box:39937 in memory (size: 8.9 KiB, free: 432.8 MiB)
+26/12/17 12:20:18 INFO TaskSetManager: Starting task 5.0 in stage 26.0 (TID 57) (fedora.fritz.box, executor driver, partition 5, PROCESS_LOCAL, 10241 bytes) 
+26/12/17 12:20:18 INFO TaskSetManager: Starting task 6.0 in stage 26.0 (TID 58) (fedora.fritz.box, executor driver, partition 6, PROCESS_LOCAL, 10154 bytes) 
+26/12/17 12:20:18 INFO TaskSetManager: Starting task 7.0 in stage 26.0 (TID 59) (fedora.fritz.box, executor driver, partition 7, PROCESS_LOCAL, 10206 bytes) 
+26/12/17 12:20:18 INFO Executor: Running task 1.0 in stage 26.0 (TID 53)
+26/12/17 12:20:18 INFO Executor: Running task 0.0 in stage 26.0 (TID 52)
+26/12/17 12:20:18 INFO Executor: Running task 3.0 in stage 26.0 (TID 55)
+26/12/17 12:20:18 INFO Executor: Running task 4.0 in stage 26.0 (TID 56)
+26/12/17 12:20:18 INFO Executor: Running task 5.0 in stage 26.0 (TID 57)
+26/12/17 12:20:18 INFO Executor: Running task 2.0 in stage 26.0 (TID 54)
+26/12/17 12:20:18 INFO Executor: Running task 6.0 in stage 26.0 (TID 58)
+26/12/17 12:20:18 INFO Executor: Running task 7.0 in stage 26.0 (TID 59)
+26/12/17 12:20:18 INFO BlockManagerInfo: Removed broadcast_13_piece0 on fedora.fritz.box:39937 in memory (size: 15.7 KiB, free: 432.8 MiB)
+26/12/17 12:20:18 INFO BlockManagerInfo: Removed broadcast_12_piece0 on fedora.fritz.box:39937 in memory (size: 11.6 KiB, free: 432.8 MiB)
+26/12/17 12:20:18 INFO CodeGenerator: Code generated in 65.825584 ms
+26/12/17 12:20:18 INFO BlockManagerInfo: Removed broadcast_11_piece0 on fedora.fritz.box:39937 in memory (size: 5.9 KiB, free: 432.8 MiB)
+26/12/17 12:20:18 INFO CodeGenerator: Code generated in 42.413662 ms
+26/12/17 12:20:18 INFO CodeGenerator: Code generated in 32.867331 ms
+26/12/17 12:20:18 INFO PythonRunner: Times: total = 266, boot = -10734, init = 11000, finish = 0
+26/12/17 12:20:18 INFO PythonRunner: Times: total = 288, boot = -10693, init = 10980, finish = 1
+26/12/17 12:20:18 INFO Executor: Finished task 6.0 in stage 26.0 (TID 58). 5447 bytes result sent to driver
+26/12/17 12:20:18 INFO TaskSetManager: Finished task 6.0 in stage 26.0 (TID 58) in 343 ms on fedora.fritz.box (executor driver) (1/8)
+26/12/17 12:20:18 INFO PythonRunner: Times: total = 352, boot = -10742, init = 11094, finish = 0
+26/12/17 12:20:18 INFO Executor: Finished task 5.0 in stage 26.0 (TID 57). 5447 bytes result sent to driver
+26/12/17 12:20:18 INFO TaskSetManager: Finished task 5.0 in stage 26.0 (TID 57) in 382 ms on fedora.fritz.box (executor driver) (2/8)
+26/12/17 12:20:18 INFO PythonRunner: Times: total = 372, boot = -10868, init = 11240, finish = 0
+26/12/17 12:20:18 INFO Executor: Finished task 3.0 in stage 26.0 (TID 55). 5447 bytes result sent to driver
+26/12/17 12:20:18 INFO TaskSetManager: Finished task 3.0 in stage 26.0 (TID 55) in 410 ms on fedora.fritz.box (executor driver) (3/8)
+26/12/17 12:20:18 INFO PythonRunner: Times: total = 405, boot = -10788, init = 11193, finish = 0
+26/12/17 12:20:18 INFO Executor: Finished task 4.0 in stage 26.0 (TID 56). 5447 bytes result sent to driver
+26/12/17 12:20:18 INFO TaskSetManager: Finished task 4.0 in stage 26.0 (TID 56) in 432 ms on fedora.fritz.box (executor driver) (4/8)
+26/12/17 12:20:18 INFO PythonRunner: Times: total = 422, boot = -10969, init = 11388, finish = 3
+26/12/17 12:20:18 INFO Executor: Finished task 1.0 in stage 26.0 (TID 53). 5447 bytes result sent to driver
+26/12/17 12:20:18 INFO TaskSetManager: Finished task 1.0 in stage 26.0 (TID 53) in 489 ms on fedora.fritz.box (executor driver) (5/8)
+26/12/17 12:20:18 INFO Executor: Finished task 7.0 in stage 26.0 (TID 59). 5447 bytes result sent to driver
+26/12/17 12:20:18 INFO TaskSetManager: Finished task 7.0 in stage 26.0 (TID 59) in 488 ms on fedora.fritz.box (executor driver) (6/8)
+26/12/17 12:20:18 INFO PythonRunner: Times: total = 472, boot = -10593, init = 11064, finish = 1
+26/12/17 12:20:18 INFO Executor: Finished task 2.0 in stage 26.0 (TID 54). 5447 bytes result sent to driver
+26/12/17 12:20:18 INFO PythonRunner: Times: total = 500, boot = -10642, init = 11142, finish = 0
+26/12/17 12:20:18 INFO TaskSetManager: Finished task 2.0 in stage 26.0 (TID 54) in 522 ms on fedora.fritz.box (executor driver) (7/8)
+26/12/17 12:20:18 INFO Executor: Finished task 0.0 in stage 26.0 (TID 52). 5447 bytes result sent to driver
+26/12/17 12:20:18 INFO TaskSetManager: Finished task 0.0 in stage 26.0 (TID 52) in 546 ms on fedora.fritz.box (executor driver) (8/8)
+26/12/17 12:20:18 INFO TaskSchedulerImpl: Removed TaskSet 26.0, whose tasks have all completed, from pool 
+26/12/17 12:20:18 INFO DAGScheduler: ShuffleMapStage 26 (count at NativeMethodAccessorImpl.java:0) finished in 0.569 s
+26/12/17 12:20:18 INFO DAGScheduler: looking for newly runnable stages
+26/12/17 12:20:18 INFO DAGScheduler: running: Set()
+26/12/17 12:20:18 INFO DAGScheduler: waiting: Set()
+26/12/17 12:20:18 INFO DAGScheduler: failed: Set()
+26/12/17 12:20:18 INFO ShufflePartitionsUtil: For shuffle(6), advisory target size: 67108864, actual target size 1048576, minimum partition size: 1048576
+26/12/17 12:20:18 INFO CodeGenerator: Code generated in 44.205529 ms
+26/12/17 12:20:18 INFO DAGScheduler: Registering RDD 70 (count at NativeMethodAccessorImpl.java:0) as input to shuffle 7
+26/12/17 12:20:18 INFO DAGScheduler: Got map stage job 15 (count at NativeMethodAccessorImpl.java:0) with 1 output partitions
+26/12/17 12:20:18 INFO DAGScheduler: Final stage: ShuffleMapStage 28 (count at NativeMethodAccessorImpl.java:0)
+26/12/17 12:20:18 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 27)
+26/12/17 12:20:18 INFO DAGScheduler: Missing parents: List()
+26/12/17 12:20:18 INFO DAGScheduler: Submitting ShuffleMapStage 28 (MapPartitionsRDD[70] at count at NativeMethodAccessorImpl.java:0), which has no missing parents
+26/12/17 12:20:18 INFO MemoryStore: Block broadcast_16 stored as values in memory (estimated size 62.5 KiB, free 424.7 MiB)
+26/12/17 12:20:18 INFO MemoryStore: Block broadcast_16_piece0 stored as bytes in memory (estimated size 28.1 KiB, free 424.6 MiB)
+26/12/17 12:20:18 INFO BlockManagerInfo: Added broadcast_16_piece0 in memory on fedora.fritz.box:39937 (size: 28.1 KiB, free: 432.8 MiB)
+26/12/17 12:20:18 INFO SparkContext: Created broadcast 16 from broadcast at DAGScheduler.scala:1585
+26/12/17 12:20:18 INFO DAGScheduler: Submitting 1 missing tasks from ShuffleMapStage 28 (MapPartitionsRDD[70] at count at NativeMethodAccessorImpl.java:0) (first 15 tasks are for partitions Vector(0))
+26/12/17 12:20:18 INFO TaskSchedulerImpl: Adding task set 28.0 with 1 tasks resource profile 0
+26/12/17 12:20:18 INFO TaskSetManager: Starting task 0.0 in stage 28.0 (TID 60) (fedora.fritz.box, executor driver, partition 0, NODE_LOCAL, 9149 bytes) 
+26/12/17 12:20:18 INFO Executor: Running task 0.0 in stage 28.0 (TID 60)
+26/12/17 12:20:18 INFO ShuffleBlockFetcherIterator: Getting 8 (54.1 KiB) non-empty blocks including 8 (54.1 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/17 12:20:18 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 2 ms
+26/12/17 12:20:18 INFO CodeGenerator: Code generated in 32.520096 ms
+26/12/17 12:20:18 INFO Executor: Finished task 0.0 in stage 28.0 (TID 60). 7874 bytes result sent to driver
+26/12/17 12:20:18 INFO TaskSetManager: Finished task 0.0 in stage 28.0 (TID 60) in 73 ms on fedora.fritz.box (executor driver) (1/1)
+26/12/17 12:20:18 INFO TaskSchedulerImpl: Removed TaskSet 28.0, whose tasks have all completed, from pool 
+26/12/17 12:20:18 INFO DAGScheduler: ShuffleMapStage 28 (count at NativeMethodAccessorImpl.java:0) finished in 0.082 s
+26/12/17 12:20:18 INFO DAGScheduler: looking for newly runnable stages
+26/12/17 12:20:18 INFO DAGScheduler: running: Set()
+26/12/17 12:20:18 INFO DAGScheduler: waiting: Set()
+26/12/17 12:20:18 INFO DAGScheduler: failed: Set()
+26/12/17 12:20:18 INFO CodeGenerator: Code generated in 7.670424 ms
+26/12/17 12:20:18 INFO SparkContext: Starting job: count at NativeMethodAccessorImpl.java:0
+26/12/17 12:20:18 INFO DAGScheduler: Got job 16 (count at NativeMethodAccessorImpl.java:0) with 1 output partitions
+26/12/17 12:20:18 INFO DAGScheduler: Final stage: ResultStage 31 (count at NativeMethodAccessorImpl.java:0)
+26/12/17 12:20:18 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 30)
+26/12/17 12:20:18 INFO DAGScheduler: Missing parents: List()
+26/12/17 12:20:18 INFO DAGScheduler: Submitting ResultStage 31 (MapPartitionsRDD[73] at count at NativeMethodAccessorImpl.java:0), which has no missing parents
+26/12/17 12:20:18 INFO MemoryStore: Block broadcast_17 stored as values in memory (estimated size 12.5 KiB, free 424.6 MiB)
+26/12/17 12:20:18 INFO MemoryStore: Block broadcast_17_piece0 stored as bytes in memory (estimated size 5.9 KiB, free 424.6 MiB)
+26/12/17 12:20:18 INFO BlockManagerInfo: Added broadcast_17_piece0 in memory on fedora.fritz.box:39937 (size: 5.9 KiB, free: 432.8 MiB)
+26/12/17 12:20:18 INFO SparkContext: Created broadcast 17 from broadcast at DAGScheduler.scala:1585
+26/12/17 12:20:18 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 31 (MapPartitionsRDD[73] at count at NativeMethodAccessorImpl.java:0) (first 15 tasks are for partitions Vector(0))
+26/12/17 12:20:18 INFO TaskSchedulerImpl: Adding task set 31.0 with 1 tasks resource profile 0
+26/12/17 12:20:18 INFO TaskSetManager: Starting task 0.0 in stage 31.0 (TID 61) (fedora.fritz.box, executor driver, partition 0, NODE_LOCAL, 9160 bytes) 
+26/12/17 12:20:18 INFO Executor: Running task 0.0 in stage 31.0 (TID 61)
+26/12/17 12:20:18 INFO ShuffleBlockFetcherIterator: Getting 1 (60.0 B) non-empty blocks including 1 (60.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/17 12:20:18 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/17 12:20:18 INFO CodeGenerator: Code generated in 7.566253 ms
+26/12/17 12:20:18 INFO Executor: Finished task 0.0 in stage 31.0 (TID 61). 3995 bytes result sent to driver
+26/12/17 12:20:18 INFO TaskSetManager: Finished task 0.0 in stage 31.0 (TID 61) in 16 ms on fedora.fritz.box (executor driver) (1/1)
+26/12/17 12:20:18 INFO TaskSchedulerImpl: Removed TaskSet 31.0, whose tasks have all completed, from pool 
+26/12/17 12:20:18 INFO DAGScheduler: ResultStage 31 (count at NativeMethodAccessorImpl.java:0) finished in 0.024 s
+26/12/17 12:20:18 INFO DAGScheduler: Job 16 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/17 12:20:18 INFO TaskSchedulerImpl: Killing all running tasks in stage 31: Stage finished
+26/12/17 12:20:18 INFO DAGScheduler: Job 16 finished: count at NativeMethodAccessorImpl.java:0, took 0.026830 s
+26/12/17 12:20:18 INFO CodeGenerator: Code generated in 8.102094 ms
+26/12/17 12:20:18 INFO DAGScheduler: Registering RDD 75 (count at NativeMethodAccessorImpl.java:0) as input to shuffle 8
+26/12/17 12:20:18 INFO DAGScheduler: Got map stage job 17 (count at NativeMethodAccessorImpl.java:0) with 8 output partitions
+26/12/17 12:20:18 INFO DAGScheduler: Final stage: ShuffleMapStage 32 (count at NativeMethodAccessorImpl.java:0)
+26/12/17 12:20:18 INFO DAGScheduler: Parents of final stage: List()
+26/12/17 12:20:18 INFO DAGScheduler: Missing parents: List()
+26/12/17 12:20:18 INFO DAGScheduler: Submitting ShuffleMapStage 32 (MapPartitionsRDD[75] at count at NativeMethodAccessorImpl.java:0), which has no missing parents
+26/12/17 12:20:18 INFO MemoryStore: Block broadcast_18 stored as values in memory (estimated size 15.8 KiB, free 424.6 MiB)
+26/12/17 12:20:18 INFO MemoryStore: Block broadcast_18_piece0 stored as bytes in memory (estimated size 8.2 KiB, free 424.6 MiB)
+26/12/17 12:20:18 INFO BlockManagerInfo: Added broadcast_18_piece0 in memory on fedora.fritz.box:39937 (size: 8.2 KiB, free: 432.8 MiB)
+26/12/17 12:20:18 INFO SparkContext: Created broadcast 18 from broadcast at DAGScheduler.scala:1585
+26/12/17 12:20:18 INFO DAGScheduler: Submitting 8 missing tasks from ShuffleMapStage 32 (MapPartitionsRDD[75] at count at NativeMethodAccessorImpl.java:0) (first 15 tasks are for partitions Vector(0, 1, 2, 3, 4, 5, 6, 7))
+26/12/17 12:20:18 INFO TaskSchedulerImpl: Adding task set 32.0 with 8 tasks resource profile 0
+26/12/17 12:20:18 INFO TaskSetManager: Starting task 0.0 in stage 32.0 (TID 62) (fedora.fritz.box, executor driver, partition 0, PROCESS_LOCAL, 10026 bytes) 
+26/12/17 12:20:18 INFO TaskSetManager: Starting task 1.0 in stage 32.0 (TID 63) (fedora.fritz.box, executor driver, partition 1, PROCESS_LOCAL, 10151 bytes) 
+26/12/17 12:20:18 INFO TaskSetManager: Starting task 2.0 in stage 32.0 (TID 64) (fedora.fritz.box, executor driver, partition 2, PROCESS_LOCAL, 10246 bytes) 
+26/12/17 12:20:18 INFO TaskSetManager: Starting task 3.0 in stage 32.0 (TID 65) (fedora.fritz.box, executor driver, partition 3, PROCESS_LOCAL, 10250 bytes) 
+26/12/17 12:20:18 INFO TaskSetManager: Starting task 4.0 in stage 32.0 (TID 66) (fedora.fritz.box, executor driver, partition 4, PROCESS_LOCAL, 10247 bytes) 
+26/12/17 12:20:18 INFO TaskSetManager: Starting task 5.0 in stage 32.0 (TID 67) (fedora.fritz.box, executor driver, partition 5, PROCESS_LOCAL, 10241 bytes) 
+26/12/17 12:20:18 INFO TaskSetManager: Starting task 6.0 in stage 32.0 (TID 68) (fedora.fritz.box, executor driver, partition 6, PROCESS_LOCAL, 10154 bytes) 
+26/12/17 12:20:18 INFO TaskSetManager: Starting task 7.0 in stage 32.0 (TID 69) (fedora.fritz.box, executor driver, partition 7, PROCESS_LOCAL, 10206 bytes) 
+26/12/17 12:20:18 INFO Executor: Running task 0.0 in stage 32.0 (TID 62)
+26/12/17 12:20:18 INFO Executor: Running task 6.0 in stage 32.0 (TID 68)
+26/12/17 12:20:18 INFO Executor: Running task 1.0 in stage 32.0 (TID 63)
+26/12/17 12:20:18 INFO Executor: Running task 2.0 in stage 32.0 (TID 64)
+26/12/17 12:20:18 INFO Executor: Running task 3.0 in stage 32.0 (TID 65)
+26/12/17 12:20:18 INFO Executor: Running task 5.0 in stage 32.0 (TID 67)
+26/12/17 12:20:18 INFO Executor: Running task 7.0 in stage 32.0 (TID 69)
+26/12/17 12:20:18 INFO Executor: Running task 4.0 in stage 32.0 (TID 66)
+26/12/17 12:20:18 INFO CodeGenerator: Code generated in 12.654787 ms
+26/12/17 12:20:19 INFO PythonRunner: Times: total = 259, boot = -9909, init = 10168, finish = 0
+26/12/17 12:20:19 INFO PythonRunner: Times: total = 273, boot = -9919, init = 10192, finish = 0
+26/12/17 12:20:19 INFO Executor: Finished task 5.0 in stage 32.0 (TID 67). 2366 bytes result sent to driver
+26/12/17 12:20:19 INFO PythonRunner: Times: total = 278, boot = -10069, init = 10347, finish = 0
+26/12/17 12:20:19 INFO Executor: Finished task 4.0 in stage 32.0 (TID 66). 2323 bytes result sent to driver
+26/12/17 12:20:19 INFO Executor: Finished task 6.0 in stage 32.0 (TID 68). 2323 bytes result sent to driver
+26/12/17 12:20:19 INFO PythonRunner: Times: total = 306, boot = -9846, init = 10152, finish = 0
+26/12/17 12:20:19 INFO BlockManagerInfo: Removed broadcast_15_piece0 on fedora.fritz.box:39937 in memory (size: 26.0 KiB, free: 432.8 MiB)
+26/12/17 12:20:19 INFO TaskSetManager: Finished task 5.0 in stage 32.0 (TID 67) in 323 ms on fedora.fritz.box (executor driver) (1/8)
+26/12/17 12:20:19 INFO Executor: Finished task 1.0 in stage 32.0 (TID 63). 2323 bytes result sent to driver
+26/12/17 12:20:19 INFO TaskSetManager: Finished task 4.0 in stage 32.0 (TID 66) in 336 ms on fedora.fritz.box (executor driver) (2/8)
+26/12/17 12:20:19 INFO TaskSetManager: Finished task 6.0 in stage 32.0 (TID 68) in 336 ms on fedora.fritz.box (executor driver) (3/8)
+26/12/17 12:20:19 INFO TaskSetManager: Finished task 1.0 in stage 32.0 (TID 63) in 341 ms on fedora.fritz.box (executor driver) (4/8)
+26/12/17 12:20:19 INFO PythonRunner: Times: total = 344, boot = -9820, init = 10164, finish = 0
+26/12/17 12:20:19 INFO Executor: Finished task 0.0 in stage 32.0 (TID 62). 2323 bytes result sent to driver
+26/12/17 12:20:19 INFO PythonRunner: Times: total = 354, boot = -9957, init = 10310, finish = 1
+26/12/17 12:20:19 INFO TaskSetManager: Finished task 0.0 in stage 32.0 (TID 62) in 369 ms on fedora.fritz.box (executor driver) (5/8)
+26/12/17 12:20:19 INFO BlockManagerInfo: Removed broadcast_16_piece0 on fedora.fritz.box:39937 in memory (size: 28.1 KiB, free: 432.8 MiB)
+26/12/17 12:20:19 INFO Executor: Finished task 2.0 in stage 32.0 (TID 64). 2323 bytes result sent to driver
+26/12/17 12:20:19 INFO TaskSetManager: Finished task 2.0 in stage 32.0 (TID 64) in 372 ms on fedora.fritz.box (executor driver) (6/8)
+26/12/17 12:20:19 INFO BlockManagerInfo: Removed broadcast_14_piece0 on fedora.fritz.box:39937 in memory (size: 900.2 KiB, free: 433.7 MiB)
+26/12/17 12:20:19 INFO PythonRunner: Times: total = 382, boot = -9980, init = 10362, finish = 0
+26/12/17 12:20:19 INFO Executor: Finished task 7.0 in stage 32.0 (TID 69). 2323 bytes result sent to driver
+26/12/17 12:20:19 INFO BlockManagerInfo: Removed broadcast_17_piece0 on fedora.fritz.box:39937 in memory (size: 5.9 KiB, free: 433.7 MiB)
+26/12/17 12:20:19 INFO TaskSetManager: Finished task 7.0 in stage 32.0 (TID 69) in 395 ms on fedora.fritz.box (executor driver) (7/8)
+26/12/17 12:20:19 INFO PythonRunner: Times: total = 435, boot = -9909, init = 10344, finish = 0
+26/12/17 12:20:19 INFO Executor: Finished task 3.0 in stage 32.0 (TID 65). 2323 bytes result sent to driver
+26/12/17 12:20:19 INFO TaskSetManager: Finished task 3.0 in stage 32.0 (TID 65) in 451 ms on fedora.fritz.box (executor driver) (8/8)
+26/12/17 12:20:19 INFO TaskSchedulerImpl: Removed TaskSet 32.0, whose tasks have all completed, from pool 
+26/12/17 12:20:19 INFO DAGScheduler: ShuffleMapStage 32 (count at NativeMethodAccessorImpl.java:0) finished in 0.460 s
+26/12/17 12:20:19 INFO DAGScheduler: looking for newly runnable stages
+26/12/17 12:20:19 INFO DAGScheduler: running: Set()
+26/12/17 12:20:19 INFO DAGScheduler: waiting: Set()
+26/12/17 12:20:19 INFO DAGScheduler: failed: Set()
+26/12/17 12:20:19 INFO SparkContext: Starting job: count at NativeMethodAccessorImpl.java:0
+26/12/17 12:20:19 INFO DAGScheduler: Got job 18 (count at NativeMethodAccessorImpl.java:0) with 1 output partitions
+26/12/17 12:20:19 INFO DAGScheduler: Final stage: ResultStage 34 (count at NativeMethodAccessorImpl.java:0)
+26/12/17 12:20:19 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 33)
+26/12/17 12:20:19 INFO DAGScheduler: Missing parents: List()
+26/12/17 12:20:19 INFO DAGScheduler: Submitting ResultStage 34 (MapPartitionsRDD[78] at count at NativeMethodAccessorImpl.java:0), which has no missing parents
+26/12/17 12:20:19 INFO MemoryStore: Block broadcast_19 stored as values in memory (estimated size 12.5 KiB, free 433.6 MiB)
+26/12/17 12:20:19 INFO MemoryStore: Block broadcast_19_piece0 stored as bytes in memory (estimated size 5.9 KiB, free 433.6 MiB)
+26/12/17 12:20:19 INFO BlockManagerInfo: Added broadcast_19_piece0 in memory on fedora.fritz.box:39937 (size: 5.9 KiB, free: 433.7 MiB)
+26/12/17 12:20:19 INFO SparkContext: Created broadcast 19 from broadcast at DAGScheduler.scala:1585
+26/12/17 12:20:19 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 34 (MapPartitionsRDD[78] at count at NativeMethodAccessorImpl.java:0) (first 15 tasks are for partitions Vector(0))
+26/12/17 12:20:19 INFO TaskSchedulerImpl: Adding task set 34.0 with 1 tasks resource profile 0
+26/12/17 12:20:19 INFO TaskSetManager: Starting task 0.0 in stage 34.0 (TID 70) (fedora.fritz.box, executor driver, partition 0, NODE_LOCAL, 9160 bytes) 
+26/12/17 12:20:19 INFO Executor: Running task 0.0 in stage 34.0 (TID 70)
+26/12/17 12:20:19 INFO ShuffleBlockFetcherIterator: Getting 8 (480.0 B) non-empty blocks including 8 (480.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/17 12:20:19 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/17 12:20:19 INFO Executor: Finished task 0.0 in stage 34.0 (TID 70). 3995 bytes result sent to driver
+26/12/17 12:20:19 INFO TaskSetManager: Finished task 0.0 in stage 34.0 (TID 70) in 11 ms on fedora.fritz.box (executor driver) (1/1)
+26/12/17 12:20:19 INFO TaskSchedulerImpl: Removed TaskSet 34.0, whose tasks have all completed, from pool 
+26/12/17 12:20:19 INFO DAGScheduler: ResultStage 34 (count at NativeMethodAccessorImpl.java:0) finished in 0.018 s
+26/12/17 12:20:19 INFO DAGScheduler: Job 18 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/17 12:20:19 INFO TaskSchedulerImpl: Killing all running tasks in stage 34: Stage finished
+26/12/17 12:20:19 INFO DAGScheduler: Job 18 finished: count at NativeMethodAccessorImpl.java:0, took 0.021015 s
+true_positives : 1088
+recall : 0.99179580674567
+26/12/17 12:20:19 INFO SparkContext: Starting job: toPandas at /home/schulien/academics/thesis/Sparkly-Thesis/examples/sparkly_manual.py:90
+26/12/17 12:20:19 INFO DAGScheduler: Got job 19 (toPandas at /home/schulien/academics/thesis/Sparkly-Thesis/examples/sparkly_manual.py:90) with 2 output partitions
+26/12/17 12:20:19 INFO DAGScheduler: Final stage: ResultStage 36 (toPandas at /home/schulien/academics/thesis/Sparkly-Thesis/examples/sparkly_manual.py:90)
+26/12/17 12:20:19 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 35)
+26/12/17 12:20:19 INFO DAGScheduler: Missing parents: List()
+26/12/17 12:20:19 INFO DAGScheduler: Submitting ResultStage 36 (MapPartitionsRDD[82] at toPandas at /home/schulien/academics/thesis/Sparkly-Thesis/examples/sparkly_manual.py:90), which has no missing parents
+26/12/17 12:20:19 INFO MemoryStore: Block broadcast_20 stored as values in memory (estimated size 19.4 KiB, free 433.6 MiB)
+26/12/17 12:20:19 INFO MemoryStore: Block broadcast_20_piece0 stored as bytes in memory (estimated size 9.7 KiB, free 433.6 MiB)
+26/12/17 12:20:19 INFO BlockManagerInfo: Added broadcast_20_piece0 in memory on fedora.fritz.box:39937 (size: 9.7 KiB, free: 433.7 MiB)
+26/12/17 12:20:19 INFO SparkContext: Created broadcast 20 from broadcast at DAGScheduler.scala:1585
+26/12/17 12:20:19 INFO DAGScheduler: Submitting 2 missing tasks from ResultStage 36 (MapPartitionsRDD[82] at toPandas at /home/schulien/academics/thesis/Sparkly-Thesis/examples/sparkly_manual.py:90) (first 15 tasks are for partitions Vector(0, 1))
+26/12/17 12:20:19 INFO TaskSchedulerImpl: Adding task set 36.0 with 2 tasks resource profile 0
+26/12/17 12:20:19 INFO TaskSetManager: Starting task 0.0 in stage 36.0 (TID 71) (fedora.fritz.box, executor driver, partition 0, PROCESS_LOCAL, 9160 bytes) 
+26/12/17 12:20:19 INFO TaskSetManager: Starting task 1.0 in stage 36.0 (TID 72) (fedora.fritz.box, executor driver, partition 1, PROCESS_LOCAL, 9160 bytes) 
+26/12/17 12:20:19 INFO Executor: Running task 0.0 in stage 36.0 (TID 71)
+26/12/17 12:20:19 INFO Executor: Running task 1.0 in stage 36.0 (TID 72)
+26/12/17 12:20:19 INFO BlockManager: Found block rdd_42_0 locally
+26/12/17 12:20:19 INFO BlockManager: Found block rdd_42_1 locally
+26/12/17 12:20:19 INFO CodeGenerator: Code generated in 10.887691 ms
+26/12/17 12:20:19 INFO Executor: Finished task 0.0 in stage 36.0 (TID 71). 168087 bytes result sent to driver
+26/12/17 12:20:19 INFO Executor: Finished task 1.0 in stage 36.0 (TID 72). 187853 bytes result sent to driver
+26/12/17 12:20:19 INFO TaskSetManager: Finished task 0.0 in stage 36.0 (TID 71) in 25 ms on fedora.fritz.box (executor driver) (1/2)
+26/12/17 12:20:19 INFO TaskSetManager: Finished task 1.0 in stage 36.0 (TID 72) in 26 ms on fedora.fritz.box (executor driver) (2/2)
+26/12/17 12:20:19 INFO TaskSchedulerImpl: Removed TaskSet 36.0, whose tasks have all completed, from pool 
+26/12/17 12:20:19 INFO DAGScheduler: ResultStage 36 (toPandas at /home/schulien/academics/thesis/Sparkly-Thesis/examples/sparkly_manual.py:90) finished in 0.032 s
+26/12/17 12:20:19 INFO DAGScheduler: Job 19 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/17 12:20:19 INFO TaskSchedulerImpl: Killing all running tasks in stage 36: Stage finished
+26/12/17 12:20:19 INFO DAGScheduler: Job 19 finished: toPandas at /home/schulien/academics/thesis/Sparkly-Thesis/examples/sparkly_manual.py:90, took 0.036921 s
+26/12/17 12:20:19 INFO MapPartitionsRDD: Removing RDD 42 from persistence list
+26/12/17 12:20:19 INFO BlockManager: Removing RDD 42
+26/12/17 12:20:20 INFO SparkContext: Invoking stop() from shutdown hook
+26/12/17 12:20:20 INFO SparkContext: SparkContext is stopping with exitCode 0.
+26/12/17 12:20:20 INFO SparkUI: Stopped Spark web UI at http://fedora.fritz.box:4040
+26/12/17 12:20:20 INFO MapOutputTrackerMasterEndpoint: MapOutputTrackerMasterEndpoint stopped!
+26/12/17 12:20:20 INFO MemoryStore: MemoryStore cleared
+26/12/17 12:20:20 INFO BlockManager: BlockManager stopped
+26/12/17 12:20:20 INFO BlockManagerMaster: BlockManagerMaster stopped
+26/12/17 12:20:20 INFO OutputCommitCoordinator$OutputCommitCoordinatorEndpoint: OutputCommitCoordinator stopped!
+26/12/17 12:20:20 INFO SparkContext: Successfully stopped SparkContext
+26/12/17 12:20:20 INFO ShutdownHookManager: Shutdown hook called
+26/12/17 12:20:20 INFO ShutdownHookManager: Deleting directory /tmp/spark-9bc85610-2594-4ac5-86a1-b675798d7600/pyspark-85852eec-5238-4a95-964f-d3bdda35a551
+26/12/17 12:20:20 INFO ShutdownHookManager: Deleting directory /tmp/spark-9bc85610-2594-4ac5-86a1-b675798d7600
+26/12/17 12:20:20 INFO ShutdownHookManager: Deleting directory /tmp/spark-d886b839-7712-48f8-8306-8c2f6592bebe

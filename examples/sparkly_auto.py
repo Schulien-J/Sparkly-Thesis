@@ -8,6 +8,7 @@ from sparkly.search import Searcher
 from sparkly.utils import local_parquet_to_spark_df
 from sparkly.utils import check_tables_auto
 from argparse import ArgumentParser
+import time
 
 argp = ArgumentParser()
 # blocking config
@@ -21,6 +22,7 @@ argp.add_argument('--output_file', type=str, required=False, help='where the par
 args = argp.parse_args()
 
 def main(args):
+    start = time.perf_counter() 
     # the number of candidates returned per record
     limit = args.k
 
@@ -78,6 +80,9 @@ def main(args):
         print(f'recall : {recall}')
     else:
         print('gold not provided, skipping computing recall')
+
+    elapsed = time.perf_counter() - start
+    print(f"{elapsed:.2f} s")
 
     # write output locally
     if args.output_file:
